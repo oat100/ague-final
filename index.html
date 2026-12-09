@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <title>KHIDI 대표홈페이지 UI/UX 개편 사업 제안 발표 | 아귀</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="presentation.js" defer></script>
+</head>
+<body>
+  <main class="presentation" aria-label="팀 아귀 기말발표">
+    <div class="stage">
+      <section class="slide cover" aria-labelledby="title-01" data-control-label="표지">
+        <p class="cover-chip reveal">직무수행능력평가2</p>
+        <h1 id="title-01" class="cover-title reveal" style="--step:1">KHIDI 대표홈페이지<br>UI/UX 개편 사업 제안 발표</h1>
+        <p class="cover-credits reveal" style="--step:2">TEAM. 아귀<br>STUD. 김아현, 백귀리<br>PROF. 김기태 교수님</p>
+      </section>
+
+      <section class="slide theme" aria-labelledby="title-02" hidden>
+        <p class="opening-kicker reveal">01. 핵심 주장 - 위닝 테마</p>
+        <p class="opening-intro reveal" style="--step:1">지원사업과 연구자료를 찾으러 온 이용자에게</p>
+        <h2 id="title-02" class="opening-title reveal" style="--step:2">필요한 정보를 찾기 전에,<br>홈페이지 사용법부터 익혀야 할까요?</h2>
+
+        <div class="opening-phone reveal" style="--x:1170; --y:170; --step:3">
+          <div class="opening-phone-screen"><img src="assets/opening-home.png" alt="KHIDI 모바일 홈 화면"></div>
+        </div>
+        <div class="opening-phone reveal" style="--x:1540; --y:250; --step:3">
+          <div class="opening-phone-screen"><img src="assets/opening-notices.png" alt="제목 오른쪽 정보가 화면 밖으로 잘린 KHIDI 모바일 공지사항 목록"></div>
+        </div>
+
+        <p class="opening-problem reveal" data-build="2" hidden>PC에서 쓰던 바로가기는 모바일에 없고,<br>게시물의 작성자와 등록일은 화면을 가로로 스크롤해야 합니다.</p>
+        <p class="opening-bubble reveal" data-build="2" hidden>PC에서 쓰던 바로가기, 모바일에는 어디에 있지?</p>
+        <p class="opening-bubble opening-bubble-dark reveal" data-build="2" hidden>작성자와 등록일을 보려면 가로로 스크롤 해야 되네 😓</p>
+        <div class="opening-rule reveal" data-build="2" hidden aria-hidden="true"></div>
+        <div class="opening-answer reveal" data-build="3" hidden>
+          <p>그래서 저희는</p>
+          <p>사용자 분석에 따른 퀵 메뉴와 모바일에 최적화된 화면을 설계해<br>처음 방문해도 필요한 정보에 최소한의 단계로 접근하도록 하겠습니다.</p>
+        </div>
+
+        <footer class="opening-footer">
+          <span data-page-number aria-hidden="true">03</span>
+        </footer>
+      </section>
+
+      <section class="slide strategies" aria-labelledby="title-03" hidden>
+        <p class="opening-kicker reveal">01. 핵심 주장 - 추진전략</p>
+        <span class="strategy-quote-mark reveal" style="--step:1" aria-hidden="true">“</span>
+        <p class="strategy-quote reveal" style="--step:1">처음 방문해도, 기기가 달라져도<br>필요한 정보를 쉽게 찾는<br>KHIDI 홈페이지</p>
+        <p class="strategy-summary reveal" style="--step:3">이용 목적에 따라 메뉴를 묶고, PC와 모바일의 접근 경로를<br>통일하고, 게시글 목록과 상세 내용 등 주요 정보를 읽기 쉽<br>게 배치해 누구나 필요한 서비스를 쉽게 이용하도록 하겠습<br>니다.</p>
+        <p class="strategy-kicker reveal">세 가지 전략</p>
+        <h2 id="title-03" class="strategy-title reveal" style="--step:1">탐색의 불편을<br><em>세 가지 전략</em>으로 바꿉니다</h2>
+        <ol class="strategy-list">
+          <li class="strategy-card reveal" style="--y:384; --step:2">
+            <div class="strategy-number" aria-hidden="true">01</div>
+            <div><h3>기기 간 같은 접근 경로</h3><p>PC에만 있던 바로가기를 모바일에도 제공하고, ‘바로이동’ 메뉴와 언어 표기를 기기와 관계없이 맞춥니다.</p>
+              <ul class="strategy-tags"><li>모바일 플로팅 메뉴</li><li>바로이동 통일</li><li>KRDS 언어 표기</li></ul></div>
+          </li>
+          <li class="strategy-card reveal" style="--y:588; --step:3">
+            <div class="strategy-number" aria-hidden="true">02</div>
+            <div><h3>한눈에 읽히는 모바일 화면</h3><p>가로 스크롤 없이 읽히는 목록과 표로 바꾸고, 사업공고의 핵심 정보를 본문 상단에 요약합니다.</p>
+              <ul class="strategy-tags"><li>게시물 목록</li><li>후원승인 표</li><li>공고 핵심 요약</li></ul></div>
+          </li>
+          <li class="strategy-card reveal" style="--y:792; --step:4">
+            <div class="strategy-number" aria-hidden="true">03</div>
+            <div><h3>이용 목적별 메뉴</h3><p>조회수 상위 콘텐츠와 사용자 분석으로 지원사업/연구자료 등 이용 목적에 따라 메뉴를 묶고,<br>홈에 목적별 퀵 메뉴를 둡니다.</p>
+              <ul class="strategy-tags"><li>목적별 4개 그룹</li><li>홈 퀵 메뉴</li></ul></div>
+          </li>
+        </ol>
+        <footer class="opening-footer">
+          <p class="reveal" style="--step:5">근거&nbsp; 제안서 9, 32~34쪽 (핵심 제안, 세부 추진 전략)</p>
+          <span data-page-number aria-hidden="true">04</span>
+        </footer>
+      </section>
+
+      <section class="slide evidence-observation" aria-labelledby="title-04" data-current-build="1" hidden>
+        <p class="section-label reveal">02. 왜 이 전략인가 - 직접 관찰 (AS-IS)</p>
+        <h2 id="title-04" class="reveal" style="--step: 1">같은 홈페이지인데,<br><em>PC와 모바일의 메뉴와 정보 배치가 달랐습니다.</em></h2>
+
+        <ul class="evidence-cards">
+          <li class="evidence-card reveal" style="--step: 2">
+            <p class="card-label"><b>01</b><span>접근 경로</span></p>
+            <h3>모바일에는 없는 플로팅 메뉴</h3>
+          </li>
+          <li class="evidence-card reveal" style="--step: 3">
+            <p class="card-label"><b>02</b><span>접근 경로</span></p>
+            <h3>기기마다 구성이 다른 ‘바로이동’ 메뉴</h3>
+          </li>
+          <li class="evidence-card reveal" style="--step: 4">
+            <p class="card-label"><b>03</b><span>접근 경로</span></p>
+            <h3>영어로만 표시되는 언어 선택 메뉴</h3>
+          </li>
+        </ul>
+
+        <p class="evidence-note reveal" style="--step: 5">2026년 9월 28일, KHIDI 홈페이지를 PC와 모바일에서<br>직접 사용하며 확인한 차이와 불편입니다.</p>
+
+        <figure class="evidence-detail figma-evidence reveal" data-build="1" data-build-through="1" style="--caption-x: 1053; --caption-y: 927">
+          <div class="figma-capture figma-capture-framed figma-capture-cover" style="--x: 912; --y: 384; --w: 908; --h: 493">
+            <img src="assets/access-shortcuts-desktop.png" alt="오른쪽 플로팅 메뉴가 강조된 KHIDI PC 홈">
+          </div>
+          <div class="figma-capture" style="--x: 912; --y: 384; --w: 908; --h: 493">
+            <img src="assets/access-shortcuts-desktop-highlight.svg" alt="">
+          </div>
+          <div class="figma-capture figma-capture-framed" style="--x: 772; --y: 480; --w: 250; --h: 505; --img-h: 107.63%; --img-y: -7.72%">
+            <img src="assets/access-shortcuts-mobile.png" alt="같은 플로팅 메뉴가 없는 KHIDI 모바일 홈">
+          </div>
+          <figcaption>PC의 조직도/정보공개/자료실 바로가기가 모바일에는 없어,<br>전체 메뉴를 3단계까지 열어 찾아야 합니다.</figcaption>
+        </figure>
+        <figure class="evidence-detail figma-evidence reveal" data-build="2" data-build-through="2" style="--caption-x: 1053; --caption-y: 927" hidden>
+          <div class="figma-capture figma-capture-framed figma-capture-cover" style="--x: 912; --y: 384; --w: 908; --h: 493">
+            <img src="assets/access-quick-desktop.png" alt="PC ‘바로이동’ 메뉴">
+          </div>
+          <div class="figma-capture" style="--x: 912; --y: 384; --w: 908; --h: 493">
+            <img src="assets/access-quick-desktop-highlight.svg" alt="">
+          </div>
+          <div class="figma-capture figma-capture-framed" style="--x: 772; --y: 480; --w: 250; --h: 505; --img-h: 107.63%; --img-y: -7.71%">
+            <img src="assets/access-quick-mobile.png" alt="모바일 ‘바로이동’ 메뉴에 표시된 보건산업통계">
+          </div>
+          <div class="figma-capture" style="--x: 772; --y: 480; --w: 250; --h: 505">
+            <img src="assets/access-quick-mobile-highlight.svg" alt="">
+          </div>
+          <figcaption>모바일 ‘바로이동’에 있는 국민영양통계/보건산업통계가<br>PC의 같은 메뉴에는 없습니다.</figcaption>
+        </figure>
+        <figure class="evidence-detail figma-evidence reveal" data-build="3" style="--caption-x: 1053; --caption-y: 927; --caption-width: 552" hidden>
+          <div class="figma-capture figma-capture-framed figma-capture-cover" style="--x: 912; --y: 384; --w: 908; --h: 493">
+            <img src="assets/access-language-desktop.png" alt="PC에서 영어로 표시된 언어 선택 메뉴">
+          </div>
+          <div class="figma-capture" style="--x: 912; --y: 384; --w: 908; --h: 493">
+            <img src="assets/access-language-desktop-highlight.svg" alt="">
+          </div>
+          <div class="figma-capture figma-capture-framed" style="--x: 772; --y: 480; --w: 250; --h: 505; --img-h: 107.63%; --img-y: -7.69%">
+            <img src="assets/access-language-mobile.png" alt="모바일에서 영어로 표시된 언어 선택 메뉴">
+          </div>
+          <div class="figma-capture" style="--x: 772; --y: 479; --w: 250; --h: 505">
+            <img src="assets/access-language-mobile-highlight.svg" alt="">
+          </div>
+          <figcaption>언어 선택이 영어로만 표시돼 원어를 함께 적는 KRDS 기준과 다릅니다.</figcaption>
+        </figure>
+        <div class="figma-connectors" data-build="4" hidden aria-hidden="true">
+          <img src="assets/access-connector-curve.svg" alt="">
+          <img src="assets/access-connector-flat.svg" alt="">
+          <img src="assets/access-connector-curve.svg" alt="">
+        </div>
+        <aside class="insight evidence-insight" data-build="4" hidden aria-label="인사이트">
+          <span aria-hidden="true">INSIGHT</span>
+          <p>PC에만 있던 바로가기를 모바일에도 제공하고,<br>‘바로이동’ 메뉴와 언어 표기를 기기와 관계없이 맞춥니다.</p>
+        </aside>
+        <footer class="observation-footer evidence-footer">
+          <span data-page-number data-build="1" data-build-through="3" aria-hidden="true">05</span>
+          <span data-page-number data-build="4" aria-hidden="true" hidden>06</span>
+        </footer>
+      </section>
+
+      <section class="slide evidence-observation mobile-observation" aria-labelledby="title-05" data-current-build="1" hidden>
+        <p class="section-label reveal">02. 왜 이 전략인가 - 직접 관찰 (AS-IS)</p>
+        <h2 id="title-05" class="reveal" style="--step: 1">화면은 작아졌는데,<br><em>정보를 보여주는 방식은 그대로</em>였습니다.</h2>
+
+        <ul class="evidence-cards">
+          <li class="evidence-card reveal" style="--step: 2">
+            <p class="card-label"><b>01</b><span>모바일 화면</span></p>
+            <h3>잘려 보이는 게시물 목록</h3>
+          </li>
+          <li class="evidence-card reveal" style="--step: 3">
+            <p class="card-label"><b>02</b><span>모바일 화면</span></p>
+            <h3>메뉴 탭과 겹치는 ‘+’ 버튼</h3>
+          </li>
+          <li class="evidence-card reveal" style="--step: 4">
+            <p class="card-label"><b>03</b><span>모바일 화면</span></p>
+            <h3>줄바꿈이 지나치게 많은 후원승인 표</h3>
+          </li>
+        </ul>
+
+        <p class="evidence-note reveal" style="--step: 5">2026년 9월 28일, KHIDI 홈페이지를 PC와 모바일에서<br>직접 사용하며 확인한 차이와 불편입니다.</p>
+
+        <div class="evidence-detail mobile-evidence-panel reveal">
+          <figure class="mobile-evidence-case reveal" data-build="1" data-build-through="1" style="--phone-x: 53; --caption-x: 645">
+            <div class="mobile-evidence-phone">
+              <div class="mobile-evidence-screen">
+                <div class="figma-capture" style="--x: -1.6; --y: -.8; --w: 289.6; --h: 648.8; --img-w: 100.1%; --img-h: 146.6%; --img-x: -.05%">
+                  <img src="assets/mobile-post-comparison.png" alt="모바일 너비에서 오른쪽 열이 가려진 공지사항 목록">
+                </div>
+              </div>
+            </div>
+            <div class="figma-capture" style="--x: 69; --y: 88; --w: 301; --h: 291; --img-w: 104.92%; --img-h: 325.91%; --img-x: -2.46%; --img-y: -117.45%">
+              <img src="assets/mobile-post-comparison.png" alt="">
+            </div>
+            <div class="figma-capture" style="--x: 306; --y: 90; --w: 298; --h: 287; --img-w: 106.87%; --img-h: 333.23%; --img-x: -4.36%; --img-y: -233.03%">
+              <img src="assets/mobile-post-comparison.png" alt="가로로 스크롤하면 확인할 수 있는 작성자, 등록일, 조회수, 첨부 열">
+            </div>
+            <figcaption>모바일에서 작성자/등록일/조회수를 확인하려면<br>게시글 목록을 가로로 스크롤해야 합니다.</figcaption>
+          </figure>
+          <figure class="mobile-evidence-case reveal" data-build="2" data-build-through="2" style="--phone-x: 595; --caption-x: 160" hidden>
+            <div class="mobile-evidence-phone">
+              <div class="mobile-evidence-screen">
+                <div class="figma-capture figma-capture-framed" style="--x: -.8; --y: 60.24; --w: 290.598; --h: 587.764; --img-h: 107.63%; --img-y: -7.72%">
+                  <img src="assets/mobile-tabs-capture.png" alt="모바일 홈에서 공지 탭과 더보기 버튼이 겹쳐 보이는 화면">
+                </div>
+                <img class="mobile-evidence-mask" src="assets/mobile-evidence-tabs-mask.svg" alt="">
+              </div>
+            </div>
+            <figcaption>메뉴 탭과 더보기 버튼이 겹쳐<br>상세 페이지 진입점을 알아보기 어렵습니다.</figcaption>
+          </figure>
+          <figure class="mobile-evidence-case reveal" data-build="3" style="--phone-x: 160; --caption-x: 561" hidden>
+            <div class="mobile-evidence-phone">
+              <div class="mobile-evidence-screen">
+                <div class="figma-capture" style="--x: .2; --y: -89; --w: 288; --h: 738.432; --img-w: 100.19%; --img-h: 122.15%; --img-x: -.1%; --img-y: -22.15%">
+                  <img src="assets/mobile-sponsorship-capture.png" alt="행사명과 행사기간이 한두 글자씩 줄바꿈되는 KHIDI 모바일 후원승인 페이지">
+                </div>
+              </div>
+            </div>
+            <figcaption>모바일에서 행사명이 한두 글자마다 줄바꿈되어<br>기관/기간과의 관계 등 정보를 한눈에 읽기 어렵습니다.</figcaption>
+          </figure>
+        </div>
+
+        <div class="figma-connectors" data-build="4" hidden aria-hidden="true">
+          <img src="assets/evidence-connector-curve.svg" alt="">
+          <img src="assets/evidence-connector-flat.svg" alt="">
+          <img src="assets/evidence-connector-curve.svg" alt="">
+        </div>
+        <aside class="insight evidence-insight" data-build="4" hidden aria-label="인사이트">
+          <span aria-hidden="true">INSIGHT</span>
+          <p>목록과 표를 모바일 화면 너비에 맞게 재설계하고,<br>‘+’ 버튼은 다른 요소와 겹치지 않게 배치합니다.</p>
+        </aside>
+        <footer class="observation-footer evidence-footer">
+          <span data-page-number data-build="1" data-build-through="3" aria-hidden="true">07</span>
+          <span data-page-number data-build="4" aria-hidden="true" hidden>08</span>
+        </footer>
+      </section>
+
+      <section class="slide benchmark" aria-labelledby="title-06" data-current-build="1" hidden>
+        <p class="section-label reveal">02. 왜 이 전략인가 - 벤치마킹</p>
+        <h2 id="title-06" class="reveal" style="--step: 1">다른 기관은 <em>필요한 서비스로 바로 연결</em>하고,<br>게시글의 <em>핵심 정보를 먼저</em> 보여줍니다.</h2>
+        <p class="benchmark-intro reveal" style="--step: 1">한국산업기술진흥원(KIAT), 대한무역투자진흥공사(KOTRA), 기업마당을<br>정보구조·기능·화면·콘텐츠·디자인 기준으로 비교했습니다.</p>
+
+        <div class="benchmark-examples reveal" style="--step: 2">
+          <figure class="benchmark-example">
+            <h3>KIAT <span>동종 기관</span></h3>
+            <div class="benchmark-capture">
+              <img src="assets/benchmark-kiat.png" alt="자주 찾는 서비스의 바로가기와 KIAT 공고 목록이 보이는 한국산업기술진흥원 홈페이지">
+              <aside class="benchmark-insight" data-build="2" hidden aria-label="KIAT 인사이트">
+                <h4>기기 간 일관된 이용 경험 제공</h4>
+                <p>직접 관찰한 기기별 차이를 근거로<br>PC에만 있던 플로팅 메뉴를 모바일에 추가합니다.</p>
+              </aside>
+            </div>
+            <figcaption>홈에 자주 찾는 서비스를 모은 Quick Menu를 두고,<br>공고 상단에 접수기간/담당부서를 먼저 보여 줍니다.</figcaption>
+          </figure>
+          <figure class="benchmark-example">
+            <h3>KOTRA <span>우수사</span></h3>
+            <div class="benchmark-capture">
+              <img src="assets/benchmark-kotra.png" alt="이용자의 목적과 행동으로 분류한 대한무역투자진흥공사 홈페이지의 바로가기 메뉴">
+              <aside class="benchmark-insight" data-build="3" hidden aria-label="KOTRA 인사이트">
+                <h4>이용 목적별로 서비스를 묶어 메뉴 구성</h4>
+                <p>지원사업 신청, 연구자료 등 이용자의 목적에 따라 관련 서비스를 모아 제공합니다.</p>
+              </aside>
+            </div>
+            <figcaption>‘찾아보고/물어보고/신청하고/추천받고’처럼<br>이용자의 목적과 행동을 기준으로 메뉴를 나눴습니다.</figcaption>
+          </figure>
+          <figure class="benchmark-example">
+            <h3>기업마당 <span>경쟁사</span></h3>
+            <div class="benchmark-capture">
+              <img src="assets/benchmark-bizinfo.png" alt="신청기간과 사업개요, 신청방법, 문의처가 상단에 정리된 기업마당 지원사업 공고">
+              <aside class="benchmark-insight" data-build="4" hidden aria-label="기업마당 인사이트">
+                <h4>공고 상단에 공고의 내용 요약</h4>
+                <p>사업 개요, 신청 기간, 문의처를 본문 상단에 배치해 첨부파일을 열지 않아도 공고 내용을 파악할 수 있게 합니다.</p>
+              </aside>
+            </div>
+            <figcaption>사업공고 상단에 신청기간·사업개요<br>신청방법·문의처를 모아 보여 줍니다.</figcaption>
+          </figure>
+        </div>
+
+        <footer class="observation-footer evidence-footer">
+          <span data-page-number aria-hidden="true">09</span>
+        </footer>
+      </section>
+      <section class="slide design-slide audience-slide" aria-labelledby="title-07" hidden>
+        <p class="design-kicker reveal">02. 왜 이 전략인가 - 사용자 분석</p>
+        <h2 class="design-headline reveal" id="title-07" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:0; left:calc(100 * var(--design-px)); color:#1b1b1b; font-size:calc(54 * var(--design-px)); top:calc(169 * var(--design-px)); letter-spacing:calc(-1.35 * var(--design-px)); width:calc(1080 * var(--design-px)); --step:1">
+          <span class="design-heading-line" style="line-height:1.32; margin-bottom:0">기관의 서비스와 이용 자료를 살펴보고,</span>
+          <span class="design-heading-line"><span style="line-height:1.32; color:#fd5e10">네 가지 이용 목적</span><span style="line-height:1.32">으로 묶었습니다</span></span>
+        </h2>
+        <p class="audience-intro reveal" style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.6; left:calc(1260 * var(--design-px)); color:#5f5f5f; font-size:calc(21 * var(--design-px)); top:calc(212 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:calc(560 * var(--design-px)); --step:1">서비스 이행표준·업무 유형·조회수 상위 게시물을 함께<br>검토했습니다. 아래는 사용자 유형과 관련된 게시물 사례입니다.</p>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(12 * var(--design-px)); height:calc(300 * var(--design-px)); align-items:flex-start; left:calc(100 * var(--design-px)); overflow:clip; padding:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(388 * var(--design-px)); width:calc(324 * var(--design-px)); --step:2">
+          <div style="background:#ffefe5; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(12 * var(--design-px)); padding-block:calc(5 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(16 * var(--design-px)); white-space:nowrap">기업 실무자</p>
+          </div>
+          <p style="overflow-wrap:break-word; font-weight:400; line-height:1.4; position:relative; flex-shrink:0; color:#9a9a9a; font-size:calc(15 * var(--design-px)); width:calc(268 * var(--design-px))">관련 조회수 상위 사례</p>
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.45; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(21 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:min-content">BIO Europe 2024 참가지원</p>
+          <div style="flex:1 0 0; min-height:var(--design-px); position:relative; width:100%"></div>
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; gap:calc(6 * var(--design-px)); align-items:baseline; line-height:1.1; overflow:clip; position:relative; flex-shrink:0; color:#fd5e10; white-space:nowrap">
+            <p style="font-weight:900; position:relative; flex-shrink:0; font-size:calc(40 * var(--design-px)); letter-spacing:calc(-0.8 * var(--design-px))"><span class="sr-only">78,567</span><span data-view-count aria-hidden="true">78,567</span></p>
+            <p style="font-weight:700; position:relative; flex-shrink:0; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">회</p>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(12 * var(--design-px)); height:calc(300 * var(--design-px)); align-items:flex-start; left:calc(448 * var(--design-px)); overflow:clip; padding:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(388 * var(--design-px)); width:calc(324 * var(--design-px)); --step:2">
+          <div style="background:#ffefe5; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(12 * var(--design-px)); padding-block:calc(5 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(16 * var(--design-px)); white-space:nowrap">R&amp;D 연구자</p>
+          </div>
+          <p style="overflow-wrap:break-word; font-weight:400; line-height:1.4; position:relative; flex-shrink:0; color:#9a9a9a; font-size:calc(15 * var(--design-px)); width:calc(268 * var(--design-px))">관련 조회수 상위 사례</p>
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.45; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(21 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:min-content">WHO 백신/바이오의약품 생산공정 교육</p>
+          <div style="flex:1 0 0; min-height:var(--design-px); position:relative; width:100%"></div>
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; gap:calc(6 * var(--design-px)); align-items:baseline; line-height:1.1; overflow:clip; position:relative; flex-shrink:0; color:#fd5e10; white-space:nowrap">
+            <p style="font-weight:900; position:relative; flex-shrink:0; font-size:calc(40 * var(--design-px)); letter-spacing:calc(-0.8 * var(--design-px))"><span class="sr-only">72,337</span><span data-view-count aria-hidden="true">72,337</span></p>
+            <p style="font-weight:700; position:relative; flex-shrink:0; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">회</p>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(12 * var(--design-px)); height:calc(300 * var(--design-px)); align-items:flex-start; left:calc(796 * var(--design-px)); overflow:clip; padding:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(388 * var(--design-px)); width:calc(324 * var(--design-px)); --step:2">
+          <div style="background:#ffefe5; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(12 * var(--design-px)); padding-block:calc(5 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(16 * var(--design-px)); white-space:nowrap">의료기관/국제의료</p>
+          </div>
+          <p style="overflow-wrap:break-word; font-weight:400; line-height:1.4; position:relative; flex-shrink:0; color:#9a9a9a; font-size:calc(15 * var(--design-px)); width:calc(268 * var(--design-px))">관련 조회수 상위 사례</p>
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.45; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(21 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:min-content">2024 외국인환자 유치실적 통계분석 보고서</p>
+          <div style="flex:1 0 0; min-height:var(--design-px); position:relative; width:100%"></div>
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; gap:calc(6 * var(--design-px)); align-items:baseline; line-height:1.1; overflow:clip; position:relative; flex-shrink:0; color:#fd5e10; white-space:nowrap">
+            <p style="font-weight:900; position:relative; flex-shrink:0; font-size:calc(40 * var(--design-px)); letter-spacing:calc(-0.8 * var(--design-px))"><span class="sr-only">42,279</span><span data-view-count aria-hidden="true">42,279</span></p>
+            <p style="font-weight:700; position:relative; flex-shrink:0; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">회</p>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(12 * var(--design-px)); height:calc(300 * var(--design-px)); align-items:flex-start; left:calc(1144 * var(--design-px)); overflow:clip; padding:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(388 * var(--design-px)); width:calc(324 * var(--design-px)); --step:2">
+          <div style="background:#ffefe5; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(12 * var(--design-px)); padding-block:calc(5 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(16 * var(--design-px)); white-space:nowrap">정부/정책</p>
+          </div>
+          <p style="overflow-wrap:break-word; font-weight:400; line-height:1.4; position:relative; flex-shrink:0; color:#9a9a9a; font-size:calc(15 * var(--design-px)); width:calc(268 * var(--design-px))">관련 조회수 상위 사례</p>
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.45; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(21 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:min-content">공공데이터 개방 정책 수요조사</p>
+          <div style="flex:1 0 0; min-height:var(--design-px); position:relative; width:100%"></div>
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; gap:calc(6 * var(--design-px)); align-items:baseline; line-height:1.1; overflow:clip; position:relative; flex-shrink:0; color:#fd5e10; white-space:nowrap">
+            <p style="font-weight:900; position:relative; flex-shrink:0; font-size:calc(40 * var(--design-px)); letter-spacing:calc(-0.8 * var(--design-px))"><span class="sr-only">63,324</span><span data-view-count aria-hidden="true">63,324</span></p>
+            <p style="font-weight:700; position:relative; flex-shrink:0; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">회</p>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(12 * var(--design-px)); height:calc(300 * var(--design-px)); align-items:flex-start; left:calc(1492 * var(--design-px)); overflow:clip; padding:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(388 * var(--design-px)); width:calc(324 * var(--design-px)); --step:2">
+          <div style="background:#ffefe5; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(12 * var(--design-px)); padding-block:calc(5 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(16 * var(--design-px)); white-space:nowrap">일반/구직자</p>
+          </div>
+          <p style="overflow-wrap:break-word; font-weight:400; line-height:1.4; position:relative; flex-shrink:0; color:#9a9a9a; font-size:calc(15 * var(--design-px)); width:calc(268 * var(--design-px))">관련 조회수 상위 사례</p>
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.45; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(21 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:min-content">[청년의사] 하이펙스 2024</p>
+          <div style="flex:1 0 0; min-height:var(--design-px); position:relative; width:100%"></div>
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; gap:calc(6 * var(--design-px)); align-items:baseline; line-height:1.1; overflow:clip; position:relative; flex-shrink:0; color:#fd5e10; white-space:nowrap">
+            <p style="font-weight:900; position:relative; flex-shrink:0; font-size:calc(40 * var(--design-px)); letter-spacing:calc(-0.8 * var(--design-px))"><span class="sr-only">64,551</span><span data-view-count aria-hidden="true">64,551</span></p>
+            <p style="font-weight:700; position:relative; flex-shrink:0; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">회</p>
+          </div>
+        </div>
+        <p class="reveal" data-build="2" hidden style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:1.5; left:calc(100 * var(--design-px)); color:#5f5f5f; font-size:calc(20 * var(--design-px)); top:calc(712 * var(--design-px)); white-space:nowrap; --step:4">↓ 사용자 유형별 이용 목적을 검토해 네 그룹으로 구성</p>
+        <div class="reveal" data-build="2" hidden style="overflow-wrap:break-word; position:absolute; background:#fd5e10; align-content:stretch; display:flex; flex-direction:column; gap:calc(8 * var(--design-px)); height:calc(130 * var(--design-px)); align-items:flex-start; justify-content:center; left:calc(100 * var(--design-px)); overflow:clip; padding-inline:calc(28 * var(--design-px)); padding-block:calc(24 * var(--design-px)); border-radius:calc(24 * var(--design-px)); color:#fff; top:calc(760 * var(--design-px)); width:calc(412 * var(--design-px)); --step:4">
+          <p style="font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(28 * var(--design-px)); letter-spacing:calc(-0.28 * var(--design-px)); width:100%">지원사업/사업참여</p>
+          <p style="font-weight:400; line-height:1.4; position:relative; flex-shrink:0; font-size:calc(17 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); width:100%">지원사업·참여 기회 탐색</p>
+        </div>
+        <div class="reveal" data-build="2" hidden style="overflow-wrap:break-word; position:absolute; background:#fd5e10; align-content:stretch; display:flex; flex-direction:column; gap:calc(8 * var(--design-px)); height:calc(130 * var(--design-px)); align-items:flex-start; justify-content:center; left:calc(536 * var(--design-px)); overflow:clip; padding-inline:calc(28 * var(--design-px)); padding-block:calc(24 * var(--design-px)); border-radius:calc(24 * var(--design-px)); color:#fff; top:calc(760 * var(--design-px)); width:calc(412 * var(--design-px)); --step:4">
+          <p style="font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(28 * var(--design-px)); letter-spacing:calc(-0.28 * var(--design-px)); width:100%">산업/정책/통계</p>
+          <p style="font-weight:400; line-height:1.4; position:relative; flex-shrink:0; font-size:calc(17 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); width:100%">연구자료·정책·통계 탐색</p>
+        </div>
+        <div class="reveal" data-build="2" hidden style="overflow-wrap:break-word; position:absolute; background:#fd5e10; align-content:stretch; display:flex; flex-direction:column; gap:calc(8 * var(--design-px)); height:calc(130 * var(--design-px)); align-items:flex-start; justify-content:center; left:calc(972 * var(--design-px)); overflow:clip; padding-inline:calc(28 * var(--design-px)); padding-block:calc(24 * var(--design-px)); border-radius:calc(24 * var(--design-px)); color:#fff; top:calc(760 * var(--design-px)); width:calc(412 * var(--design-px)); --step:4">
+          <p style="font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(28 * var(--design-px)); letter-spacing:calc(-0.28 * var(--design-px)); width:100%">해외진출/국제의료</p>
+          <p style="font-weight:400; line-height:1.4; position:relative; flex-shrink:0; font-size:calc(17 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); width:100%">해외진출·국제의료 정보 탐색</p>
+        </div>
+        <div class="reveal" data-build="2" hidden style="overflow-wrap:break-word; position:absolute; background:#fd5e10; align-content:stretch; display:flex; flex-direction:column; gap:calc(8 * var(--design-px)); height:calc(130 * var(--design-px)); align-items:flex-start; justify-content:center; left:calc(1408 * var(--design-px)); overflow:clip; padding-inline:calc(28 * var(--design-px)); padding-block:calc(24 * var(--design-px)); border-radius:calc(24 * var(--design-px)); color:#fff; top:calc(760 * var(--design-px)); width:calc(412 * var(--design-px)); --step:4">
+          <p style="font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(28 * var(--design-px)); letter-spacing:calc(-0.28 * var(--design-px)); width:100%">교육/행사/참여</p>
+          <p style="font-weight:400; line-height:1.4; position:relative; flex-shrink:0; font-size:calc(17 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); width:100%">교육·행사·채용 등 참여 정보</p>
+        </div>
+        <div class="reveal" data-build="2" hidden style="overflow-wrap:break-word; position:absolute; background:#ededed; align-content:stretch; display:flex; gap:calc(12 * var(--design-px)); height:calc(76 * var(--design-px)); align-items:center; left:calc(100 * var(--design-px)); overflow:clip; padding-inline:calc(24 * var(--design-px)); padding-block:calc(14 * var(--design-px)); border-radius:calc(14 * var(--design-px)); color:#5f5f5f; font-size:calc(17 * var(--design-px)); top:calc(912 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); width:calc(1720 * var(--design-px)); --step:4">
+          <p style="font-weight:700; line-height:1.5; position:relative; flex-shrink:0; white-space:nowrap">※</p>
+          <p style="font-weight:400; line-height:1.4; position:relative; flex-shrink:0; width:calc(1610 * var(--design-px))">2024.01.01~2026.09.30 등록 게시물: 공지 약 320건·연구보고서 39건 / 사용자별 불편은 가설이며, 실제 사용자 검증은 향후 수행합니다.</p>
+        </div>
+
+        <p class="design-number" data-page-number aria-hidden="true">10</p>
+      </section>
+
+      <section class="slide design-slide" aria-labelledby="title-08" hidden>
+        <p class="design-kicker reveal">03. 어떻게 바꾸는가 - 이용 목적별 메뉴</p>
+        <h2 class="design-headline reveal" id="title-08" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:0; left:calc(100 * var(--design-px)); color:#1b1b1b; font-size:calc(54 * var(--design-px)); top:calc(169 * var(--design-px)); letter-spacing:calc(-1.35 * var(--design-px)); width:calc(1080 * var(--design-px)); --step:1">
+          <span class="design-heading-line" style="margin-bottom:0"><span style="line-height:1.32; color:#fd5e10">찾으러 온 정보</span><span style="line-height:1.32">에 맞춰</span></span>
+          <span class="design-heading-line"><span style="line-height:1.32">주요 메뉴를 </span><span style="line-height:1.32; color:#fd5e10">네 가지</span><span style="line-height:1.32">로 묶습니다</span></span>
+        </h2>
+        <p class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.6; left:calc(1260 * var(--design-px)); color:#5f5f5f; font-size:calc(21 * var(--design-px)); top:calc(212 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:calc(560 * var(--design-px)); --step:1">조회수가 높은 콘텐츠와 사용자 분석을 바탕으로, 지원사업 신청·<br>자료 탐색 등 이용 목적에 따라 관련 서비스를 모았습니다.</p>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(14 * var(--design-px)); height:calc(592 * var(--design-px)); align-items:flex-start; left:calc(100 * var(--design-px)); overflow:clip; padding:calc(32 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(388 * var(--design-px)); width:calc(500 * var(--design-px)); --step:2">
+          <div style="background:#ededed; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(5 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(16 * var(--design-px)); white-space:pre">AS-IS  기관 조직 중심</p>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(13 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:500; line-height:1.3; min-width:var(--design-px); position:relative; color:#5f5f5f; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">바이오헬스산업정보</p>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(13 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:500; line-height:1.3; min-width:var(--design-px); position:relative; color:#5f5f5f; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">알림/소식</p>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(13 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:500; line-height:1.3; min-width:var(--design-px); position:relative; color:#5f5f5f; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">소통/참여</p>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(13 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:500; line-height:1.3; min-width:var(--design-px); position:relative; color:#5f5f5f; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">열린경영</p>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(13 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:500; line-height:1.3; min-width:var(--design-px); position:relative; color:#5f5f5f; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">KHIDI 소개</p>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(13 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:500; line-height:1.3; min-width:var(--design-px); position:relative; color:#5f5f5f; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">사업포털</p>
+          </div>
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; flex-direction:column; font-weight:400; gap:calc(6 * var(--design-px)); align-items:flex-start; line-height:0; overflow:clip; padding-block:calc(6 * var(--design-px)); position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(17 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); width:100%">
+            <p style="position:relative; flex-shrink:0; width:100%"><span style="font-weight:700; line-height:1.45; color:#fd5e10">사업공고</span><span style="line-height:1.45"> → ‘알림/소식’ 아래</span></p>
+            <p style="position:relative; flex-shrink:0; width:100%"><span style="font-weight:700; line-height:1.45; color:#fd5e10">통계</span><span style="line-height:1.45"> → 홈 &gt; 사업포털 &gt; KHISS</span></p>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; left:calc(616 * var(--design-px)); width:calc(64 * var(--design-px)); height:calc(64 * var(--design-px)); top:calc(652 * var(--design-px)); --step:4">
+          <img src="assets/menu-flow-arrow.svg" alt="" style="position:absolute; display:block; inset:0; max-width:none; width:100%; height:100%">
+        </div>
+        <p class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:900; line-height:1.2; left:calc(631 * var(--design-px)); font-size:calc(34 * var(--design-px)); color:#fff; top:calc(664 * var(--design-px)); letter-spacing:calc(-0.34 * var(--design-px)); white-space:nowrap; --step:4">→</p>
+        <div class="reveal" style="position:absolute; background:#ffefe5; height:calc(592 * var(--design-px)); left:calc(696 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) #0000000f; top:calc(388 * var(--design-px)); width:calc(1124 * var(--design-px)); --step:2"></div>
+        <div class="reveal" style="position:absolute; background:#fd5e10; align-content:stretch; display:flex; align-items:flex-start; left:calc(728 * var(--design-px)); overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(5 * var(--design-px)); border-radius:calc(999 * var(--design-px)); top:calc(420 * var(--design-px)); --step:3">
+          <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(16 * var(--design-px)); color:#fff; white-space:pre">TO-BE  이용 목적 중심</p>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(14 * var(--design-px)); height:calc(226 * var(--design-px)); align-items:flex-start; left:calc(728 * var(--design-px)); overflow:clip; padding-inline:calc(28 * var(--design-px)); padding-block:calc(24 * var(--design-px)); border-radius:calc(20 * var(--design-px)); top:calc(476 * var(--design-px)); width:calc(522 * var(--design-px)); --step:3">
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; gap:calc(12 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; white-space:nowrap">
+            <p style="font-weight:900; line-height:1.2; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(24 * var(--design-px)); letter-spacing:calc(-0.24 * var(--design-px))">01</p>
+            <p style="font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(26 * var(--design-px)); letter-spacing:calc(-0.26 * var(--design-px))">지원사업/사업참여</p>
+          </div>
+          <div style="align-content:start; display:flex; flex-wrap:wrap; gap:calc(8 * var(--design-px)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100%">
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">사업공고</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">공지사항</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">사업포털</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">입찰정보</p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(14 * var(--design-px)); height:calc(226 * var(--design-px)); align-items:flex-start; left:calc(1266 * var(--design-px)); overflow:clip; padding-inline:calc(28 * var(--design-px)); padding-block:calc(24 * var(--design-px)); border-radius:calc(20 * var(--design-px)); top:calc(476 * var(--design-px)); width:calc(522 * var(--design-px)); --step:3">
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; gap:calc(12 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; white-space:nowrap">
+            <p style="font-weight:900; line-height:1.2; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(24 * var(--design-px)); letter-spacing:calc(-0.24 * var(--design-px))">02</p>
+            <p style="font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(26 * var(--design-px)); letter-spacing:calc(-0.26 * var(--design-px))">산업/정책/통계</p>
+          </div>
+          <div style="align-content:start; display:flex; flex-wrap:wrap; gap:calc(8 * var(--design-px)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100%">
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">보건산업통계</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">연구자료</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">바이오헬스정책연구</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">KHIDI 브리프</p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(14 * var(--design-px)); height:calc(226 * var(--design-px)); align-items:flex-start; left:calc(728 * var(--design-px)); overflow:clip; padding-inline:calc(28 * var(--design-px)); padding-block:calc(24 * var(--design-px)); border-radius:calc(20 * var(--design-px)); top:calc(721 * var(--design-px)); width:calc(522 * var(--design-px)); --step:4">
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; gap:calc(12 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; white-space:nowrap">
+            <p style="font-weight:900; line-height:1.2; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(24 * var(--design-px)); letter-spacing:calc(-0.24 * var(--design-px))">03</p>
+            <p style="font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(26 * var(--design-px)); letter-spacing:calc(-0.26 * var(--design-px))">해외진출/국제의료</p>
+          </div>
+          <div style="align-content:start; display:flex; flex-wrap:wrap; gap:calc(8 * var(--design-px)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100%">
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">해외환자유치</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">의료기관 해외진출</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">글로벌 동향</p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(14 * var(--design-px)); height:calc(226 * var(--design-px)); align-items:flex-start; left:calc(1266 * var(--design-px)); overflow:clip; padding-inline:calc(28 * var(--design-px)); padding-block:calc(24 * var(--design-px)); border-radius:calc(20 * var(--design-px)); top:calc(721 * var(--design-px)); width:calc(522 * var(--design-px)); --step:4">
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; gap:calc(12 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; white-space:nowrap">
+            <p style="font-weight:900; line-height:1.2; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(24 * var(--design-px)); letter-spacing:calc(-0.24 * var(--design-px))">04</p>
+            <p style="font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(26 * var(--design-px)); letter-spacing:calc(-0.26 * var(--design-px))">교육/행사/참여</p>
+          </div>
+          <div style="align-content:start; display:flex; flex-wrap:wrap; gap:calc(8 * var(--design-px)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100%">
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">행사정보</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">채용정보</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">후원승인</p>
+            </div>
+            <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(8 * var(--design-px)); position:relative; border-radius:calc(10 * var(--design-px)); flex-shrink:0">
+              <p style="overflow-wrap:break-word; font-weight:400; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(17 * var(--design-px)); white-space:nowrap">포럼/세미나 자료</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="design-number" data-page-number aria-hidden="true">11</p>
+      </section>
+
+      <section class="slide design-slide home-comparison" data-current-build="1" aria-labelledby="title-09" hidden>
+        <p class="design-kicker reveal">03. 어떻게 바꾸는가 - 이용 목적별 메뉴</p>
+        <h2 class="design-headline reveal" id="title-09" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:0; left:calc(100 * var(--design-px)); color:#1b1b1b; font-size:calc(54 * var(--design-px)); top:calc(169 * var(--design-px)); letter-spacing:calc(-1.35 * var(--design-px)); width:calc(1080 * var(--design-px)); --step:1">
+          <span class="design-heading-line" style="margin-bottom:0"><span style="line-height:1.32">홈에서 </span><span style="line-height:1.32; color:#fd5e10">이용 목적에 따라</span><span style="line-height:1.32">,</span></span>
+          <span class="design-heading-line" style="line-height:1.32">관련 서비스로 들어가도록 했습니다</span>
+        </h2>
+        <p class="home-comparison-intro reveal" style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.6; left:calc(1260 * var(--design-px)); color:#5f5f5f; font-size:calc(21 * var(--design-px)); top:calc(212 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:calc(560 * var(--design-px)); --step:1">홈 상단에 이용 목적별 퀵 메뉴 4개를 두어, KHIDI 홈페이지를 처음<br>이용하는 사람도 원하는 정보로 한 번에 이동하게 합니다.</p>
+        <figure class="home-panel reveal" style="--step:2">
+          <figcaption class="home-panel-label">AS-IS  기존 홈 (PC)</figcaption>
+          <div class="home-panel-frame">
+            <img class="home-original-capture" src="assets/desktop-home-original.png" alt="개편 전 KHIDI PC 홈 화면">
+          </div>
+        </figure>
+        <figure class="home-panel home-panel-redesign reveal" style="--step:2">
+          <figcaption class="home-panel-label">TO-BE  개선 홈 (PC)</figcaption>
+          <div class="home-panel-frame">
+            <div class="home-redesign-capture">
+              <img class="home-redesign-image" src="assets/home-comparison-1-redesign.png" alt="이용 목적별 퀵 메뉴 네 개를 배치한 KHIDI PC 홈 개선안">
+              <img class="home-language-detail" src="assets/home-comparison-3-language-dropdown.png" alt="현재 언어와 Korean(한국어), English(영어)가 표시된 언어 선택" data-build="3" hidden>
+              <img class="home-focus-mask" src="assets/home-comparison-1-mask.svg" alt="" data-build="1" data-build-through="1">
+              <img class="home-focus-mask" src="assets/home-comparison-2-mask.svg" alt="" data-build="2" data-build-through="2" hidden>
+              <img class="home-focus-mask" src="assets/home-comparison-3-mask.svg" alt="" data-build="3" hidden>
+            </div>
+            <img class="home-quick-detail" src="assets/home-comparison-2-quick-dropdown.png" alt="PC와 모바일에서 공통으로 제공하는 바로이동 메뉴" data-build="2" data-build-through="2" hidden>
+          </div>
+        </figure>
+        <div class="home-change-list reveal" style="--step:3">
+          <article class="home-change" data-build="1">
+            <span aria-hidden="true">01</span>
+            <div><h3>이용 목적별로 서비스를 묶어 메뉴 구성</h3><p>지원사업 신청, 연구자료 등 이용자의 목적에 따라<br>관련 서비스를 모아 제공합니다. (벤치마킹 1, 사용자 분석)</p></div>
+          </article>
+          <article class="home-change" data-build="2" hidden>
+            <span aria-hidden="true">02</span>
+            <div><h3>PC/모바일의 주요 바로가기 메뉴 통일</h3><p>두 기기의 ‘바로이동’ 서비스를 통일하고, PC에만 있던<br>플로팅 메뉴를 모바일에도 제공합니다. (AS-IS. 2)</p></div>
+          </article>
+          <article class="home-change" data-build="3" hidden>
+            <span aria-hidden="true">03</span>
+            <div><h3>KRDS 언어 표기</h3><p>언어 선택을 English(영어) / Korean(한국어)로 표기하고,<br>현재 언어를 함께 보여 줍니다. (AS-IS. 3)</p></div>
+          </article>
+        </div>
+        <p class="design-number" data-page-number aria-hidden="true">12</p>
+      </section>
+
+      <section class="slide design-slide" aria-labelledby="title-10" hidden>
+        <div class="reveal" style="position:absolute; background:#202020; height:calc(830 * var(--design-px)); left:calc(1280 * var(--design-px)); overflow:clip; border-radius:calc(44 * var(--design-px)); box-shadow:0 calc(20 * var(--design-px)) calc(50 * var(--design-px)) 0 rgba(0,0,0,0.2); top:calc(143 * var(--design-px)); width:calc(380 * var(--design-px)); --step:1">
+          <div style="position:absolute; background:#fff; height:calc(810 * var(--design-px)); left:calc(10 * var(--design-px)); overflow:clip; border-radius:calc(36 * var(--design-px)); top:calc(10 * var(--design-px)); width:calc(360 * var(--design-px))">
+            <div style="position:absolute; height:calc(1205 * var(--design-px)); left:calc(-2 * var(--design-px)); top:calc(-272 * var(--design-px)); width:calc(362 * var(--design-px))">
+              <img src="assets/mobile-home-redesign.png" alt="이용 목적별 메뉴와 목록 아래에 더보기 버튼을 배치한 모바일 홈 개선안" style="position:absolute; inset:0; max-width:none; object-fit:cover; pointer-events:none; width:100%; height:100%">
+            </div>
+            <div class="mobile-shortcut-trigger">
+              <img src="assets/mobile-shortcut-menu.svg" alt="">
+              <p>바로가기</p>
+            </div>
+          </div>
+        </div>
+        <p class="design-kicker reveal">03. 어떻게 바꾸는가 - 기기 간 같은 접근 경로</p>
+        <h2 class="design-headline reveal" id="title-10" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:0; left:calc(100 * var(--design-px)); color:#1b1b1b; font-size:calc(54 * var(--design-px)); top:calc(169 * var(--design-px)); letter-spacing:calc(-1.35 * var(--design-px)); width:calc(1180 * var(--design-px)); --step:1">
+          <span class="design-heading-line" style="line-height:1.32; margin-bottom:0">PC에서 쓰던 길을</span>
+          <span class="design-heading-line" style="line-height:1.32; color:#fd5e10">모바일에서도 그대로</span>
+        </h2>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; gap:calc(28 * var(--design-px)); align-items:flex-start; left:calc(100 * var(--design-px)); overflow:clip; padding-inline:calc(36 * var(--design-px)); padding-block:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(392 * var(--design-px)); width:calc(722 * var(--design-px)); --step:2">
+          <p style="overflow-wrap:break-word; font-weight:900; line-height:1.1; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(40 * var(--design-px)); letter-spacing:calc(-0.8 * var(--design-px)); white-space:nowrap">01</p>
+          <div style="align-content:stretch; display:flex; flex:1 0 0; flex-direction:column; gap:calc(12 * var(--design-px)); align-items:flex-start; min-width:var(--design-px); overflow:clip; position:relative">
+            <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(28 * var(--design-px)); letter-spacing:calc(-0.28 * var(--design-px)); width:100%">모바일 플로팅 메뉴</p>
+            <div style="align-content:stretch; display:flex; gap:calc(14 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#ededed; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--design-px)); padding-block:calc(3 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+                <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(14 * var(--design-px)); white-space:nowrap">AS-IS</p>
+              </div>
+              <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:400; line-height:1.45; min-width:var(--design-px); position:relative; color:#5f5f5f; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px))">PC 화면에만 있던 바로가기 메뉴 (AS-IS. 1)</p>
+            </div>
+            <div style="align-content:stretch; display:flex; gap:calc(14 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#fd5e10; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--design-px)); padding-block:calc(3 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+                <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(14 * var(--design-px)); color:#fff; white-space:nowrap">TO-BE</p>
+              </div>
+              <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:500; line-height:1.45; min-width:var(--design-px); position:relative; color:#1b1b1b; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px))">모바일에도 같은 플로팅 메뉴 제공 - 조직도/경영공시/정보공개/<br>자료실/뉴스클리핑</p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; gap:calc(28 * var(--design-px)); align-items:flex-start; left:calc(100 * var(--design-px)); overflow:clip; padding-inline:calc(36 * var(--design-px)); padding-block:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(610 * var(--design-px)); width:calc(722 * var(--design-px)); --step:4">
+          <p style="overflow-wrap:break-word; font-weight:900; line-height:1.1; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(40 * var(--design-px)); letter-spacing:calc(-0.8 * var(--design-px)); white-space:nowrap">02</p>
+          <div style="align-content:stretch; display:flex; flex:1 0 0; flex-direction:column; gap:calc(12 * var(--design-px)); align-items:flex-start; min-width:var(--design-px); overflow:clip; position:relative">
+            <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(28 * var(--design-px)); letter-spacing:calc(-0.28 * var(--design-px)); width:100%">이용 목적별로 서비스를 묶어 메뉴 구성</p>
+            <div style="align-content:stretch; display:flex; gap:calc(14 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#ededed; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--design-px)); padding-block:calc(3 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+                <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(14 * var(--design-px)); white-space:nowrap">AS-IS</p>
+              </div>
+              <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:400; line-height:1.45; min-width:var(--design-px); position:relative; color:#5f5f5f; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px))">전체 메뉴를 여러 단계 펼쳐야 서비스에 도착</p>
+            </div>
+            <div style="align-content:stretch; display:flex; gap:calc(14 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#fd5e10; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--design-px)); padding-block:calc(3 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+                <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(14 * var(--design-px)); color:#fff; white-space:nowrap">TO-BE</p>
+              </div>
+              <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:500; line-height:1.45; min-width:var(--design-px); position:relative; color:#1b1b1b; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px))">홈에 지원사업/사업참여 등 목적별 메뉴 4개 제공 (벤치마킹 1)</p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; gap:calc(28 * var(--design-px)); align-items:flex-start; left:calc(100 * var(--design-px)); overflow:clip; padding-inline:calc(36 * var(--design-px)); padding-block:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(800 * var(--design-px)); width:calc(722 * var(--design-px)); --step:4">
+          <p style="overflow-wrap:break-word; font-weight:900; line-height:1.1; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(40 * var(--design-px)); letter-spacing:calc(-0.8 * var(--design-px)); white-space:nowrap">03</p>
+          <div style="align-content:stretch; display:flex; flex:1 0 0; flex-direction:column; gap:calc(12 * var(--design-px)); align-items:flex-start; min-width:var(--design-px); overflow:clip; position:relative">
+            <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(28 * var(--design-px)); letter-spacing:calc(-0.28 * var(--design-px)); width:100%">더보기 버튼</p>
+            <div style="align-content:stretch; display:flex; gap:calc(14 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#ededed; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--design-px)); padding-block:calc(3 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+                <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(14 * var(--design-px)); white-space:nowrap">AS-IS</p>
+              </div>
+              <p style="flex:1 0 0; font-weight:400; line-height:1.45; min-width:var(--design-px); position:relative; color:#5f5f5f; font-size:calc(18 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px)); white-space:nowrap">카테고리 탭과 ‘+’ 버튼이 겹쳐 진입점이 잘 보이지 않음 (AS-IS. 5)</p>
+            </div>
+            <div style="align-content:stretch; display:flex; gap:calc(14 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#fd5e10; align-content:stretch; display:flex; align-items:flex-start; overflow:clip; padding-inline:calc(10 * var(--design-px)); padding-block:calc(3 * var(--design-px)); position:relative; border-radius:calc(999 * var(--design-px)); flex-shrink:0">
+                <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(14 * var(--design-px)); color:#fff; white-space:nowrap">TO-BE</p>
+              </div>
+              <p style="overflow-wrap:break-word; flex:1 0 0; font-weight:500; line-height:1.45; min-width:var(--design-px); position:relative; color:#1b1b1b; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px))">목록 아래에 ‘더보기’ 버튼을 따로 두어 전체 목록으로 이동</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="design-number" data-page-number aria-hidden="true">13</p>
+        <div class="reveal" style="position:absolute; background:#202020; height:calc(830 * var(--design-px)); left:calc(869 * var(--design-px)); overflow:clip; border-radius:calc(44 * var(--design-px)); box-shadow:0 calc(20 * var(--design-px)) calc(50 * var(--design-px)) 0 rgba(0,0,0,0.2); top:calc(143 * var(--design-px)); width:calc(380 * var(--design-px)); --step:1">
+          <div style="position:absolute; background:#fff; height:calc(810 * var(--design-px)); left:calc(10 * var(--design-px)); overflow:clip; border-radius:calc(36 * var(--design-px)); top:calc(10 * var(--design-px)); width:calc(360 * var(--design-px))">
+            <div style="position:absolute; height:calc(986 * var(--design-px)); left:0; top:calc(-159 * var(--design-px)); width:calc(360 * var(--design-px))">
+              <div style="position:absolute; inset:0; overflow:hidden; pointer-events:none">
+                <img src="assets/mobile-home-original.png" alt="개편 전 KHIDI 모바일 홈 화면" style="position:absolute; height:112.13%; left:0; max-width:none; top:-12.14%; width:100%">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#1b1b1b; align-content:stretch; display:flex; align-items:flex-start; left:calc(966 * var(--design-px)); overflow:clip; padding-bottom:calc(7 * var(--design-px)); padding-top:calc(6 * var(--design-px)); padding-inline:calc(14 * var(--design-px)); border-top-left-radius:calc(15 * var(--design-px)); border-top-right-radius:calc(15 * var(--design-px)); top:calc(109 * var(--design-px)); --step:1">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(16 * var(--design-px)); color:#fff; white-space:pre">AS-IS  기존 홈 (모바일)</p>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fd5e10; align-content:stretch; display:flex; align-items:flex-start; left:calc(1370 * var(--design-px)); overflow:clip; padding-bottom:calc(7 * var(--design-px)); padding-top:calc(6 * var(--design-px)); padding-inline:calc(14 * var(--design-px)); border-top-left-radius:calc(15 * var(--design-px)); border-top-right-radius:calc(15 * var(--design-px)); top:calc(109 * var(--design-px)); --step:1">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(16 * var(--design-px)); color:#fff; white-space:pre">TO-BE  개선 홈 (모바일)</p>
+        </div>
+        <ul class="mobile-shortcut-items reveal" aria-label="바로가기 메뉴" style="--step:3">
+          <li><span class="mobile-shortcut-icon" style="--icon-crop-y:-826.32%"><img src="assets/shortcut-icon-source.png" alt=""></span>조직도</li>
+          <li><span class="mobile-shortcut-icon" style="--icon-crop-y:-1036.84%"><img src="assets/shortcut-icon-source.png" alt=""></span>경영공시</li>
+          <li><span class="mobile-shortcut-icon" style="--icon-crop-y:-1247.37%"><img src="assets/shortcut-icon-source.png" alt=""></span>정보공개</li>
+          <li><span class="mobile-shortcut-icon" style="--icon-crop-y:-1457.89%"><img src="assets/shortcut-icon-source.png" alt=""></span>자료실</li>
+          <li><span class="mobile-shortcut-icon" style="--icon-crop-y:-1668.42%"><img src="assets/shortcut-icon-source.png" alt=""></span>뉴스클리핑</li>
+        </ul>
+        <div class="reveal" style="position:absolute; height:0; left:calc(1635 * var(--design-px)); top:calc(839 * var(--design-px)); width:calc(90 * var(--design-px)); --step:4">
+          <div style="position:absolute; inset:calc(-6.1 * var(--design-px)) -6.78% calc(-6.1 * var(--design-px)) 0">
+            <img src="assets/floating-menu-arrow.svg" alt="" style="display:block; max-width:none; width:100%; height:100%">
+          </div>
+        </div>
+        <p class="reveal" style="translate:-50% 0; overflow-wrap:break-word; position:absolute; line-height:normal; left:calc(1689.5 * var(--design-px)); font-style:normal; font-size:calc(13.729 * var(--design-px)); color:#000; text-align:center; top:calc(813 * var(--design-px)); white-space:nowrap; --step:4">Tap 시</p>
+      </section>
+
+      <section class="slide design-slide" aria-labelledby="title-11" hidden>
+        <p class="design-kicker reveal">03. 어떻게 바꾸는가 - 한눈에 읽히는 모바일 화면</p>
+        <h2 class="design-headline reveal" id="title-11" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:0; left:calc(100 * var(--design-px)); color:#1b1b1b; font-size:calc(54 * var(--design-px)); top:calc(169 * var(--design-px)); letter-spacing:calc(-1.35 * var(--design-px)); width:calc(1080 * var(--design-px)); --step:1">
+          <span class="design-heading-line" style="line-height:1.32; margin-bottom:0">놓치는 정보 없이</span>
+          <span class="design-heading-line" style="line-height:1.32; color:#fd5e10">한 화면에 읽힙니다</span>
+        </h2>
+        <div class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:0; left:calc(1260 * var(--design-px)); color:#5f5f5f; font-size:calc(21 * var(--design-px)); top:calc(212 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:calc(560 * var(--design-px)); --step:1">
+          <p style="line-height:1.6; margin-bottom:0">가로 스크롤이 필요하던 목록과 한 글자씩 끊기던 표를,<br>모바일 폭에 맞춘 카드형 구성으로 바꿉니다.</p>
+          <p style="line-height:1.6">게시글의 제목과 부가정보는 화면 너비 안에 배치하고,<br>후원승인 정보는 행사별로 한눈에 들어오게 재설계했습니다.</p>
+        </div>
+        <p class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:1.3; left:calc(100 * var(--design-px)); color:#1b1b1b; font-size:calc(26 * var(--design-px)); top:calc(388 * var(--design-px)); letter-spacing:calc(-0.26 * var(--design-px)); white-space:nowrap; --step:2">게시물 목록</p>
+        <div class="reveal" style="position:absolute; background:#fff; border-width:max(1px,calc(2 * var(--design-px))); border-color:#e4e4e4; border-style:solid; height:calc(450 * var(--design-px)); left:calc(100 * var(--design-px)); overflow:clip; border-radius:calc(20 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(440 * var(--design-px)); width:calc(380 * var(--design-px)); --step:3">
+          <div style="position:absolute; height:calc(1055.505 * var(--design-px)); left:calc(14 * var(--design-px)); top:calc(-264 * var(--design-px)); width:calc(348 * var(--design-px))">
+            <img src="assets/mobile-list-original.png" alt="모바일에서 목록의 일부 정보가 잘리는 기존 게시물 화면" style="position:absolute; inset:0; max-width:none; object-fit:cover; pointer-events:none; width:100%; height:100%">
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#1b1b1b; align-content:stretch; display:flex; align-items:flex-start; left:calc(114 * var(--design-px)); overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(6 * var(--design-px)); border-radius:calc(999 * var(--design-px)); top:calc(454 * var(--design-px)); --step:3">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(16 * var(--design-px)); color:#fff; white-space:nowrap">AS-IS</p>
+        </div>
+        <div class="reveal" style="position:absolute; left:calc(492 * var(--design-px)); width:calc(56 * var(--design-px)); height:calc(56 * var(--design-px)); top:calc(637 * var(--design-px)); --step:4">
+          <img src="assets/mobile-comparison-arrow.svg" alt="" style="position:absolute; display:block; inset:0; max-width:none; width:100%; height:100%">
+        </div>
+        <p class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:900; line-height:1.5; left:calc(505 * var(--design-px)); font-size:calc(30 * var(--design-px)); color:#fff; top:calc(639 * var(--design-px)); letter-spacing:calc(-0.3 * var(--design-px)); white-space:nowrap; --step:4">→</p>
+        <div class="reveal" style="position:absolute; background:#fff; border-width:max(1px,calc(3 * var(--design-px))); border-color:#fd5e10; border-style:solid; height:calc(450 * var(--design-px)); left:calc(560 * var(--design-px)); overflow:clip; border-radius:calc(20 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(440 * var(--design-px)); width:calc(380 * var(--design-px)); --step:3">
+          <div style="position:absolute; height:calc(694.611 * var(--design-px)); left:calc(13 * var(--design-px)); top:calc(-67 * var(--design-px)); width:calc(348 * var(--design-px)); border:var(--design-px) solid #b7babe">
+            <img src="assets/mobile-list-redesign.png" alt="작성자, 등록일, 조회수를 제목 아래에 배치한 개선안" style="position:absolute; inset:0; max-width:none; object-fit:cover; pointer-events:none; width:100%; height:100%">
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fd5e10; align-content:stretch; display:flex; align-items:flex-start; left:calc(574 * var(--design-px)); overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(6 * var(--design-px)); border-radius:calc(999 * var(--design-px)); top:calc(454 * var(--design-px)); --step:3">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(16 * var(--design-px)); color:#fff; white-space:nowrap">TO-BE</p>
+        </div>
+        <div class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:500; line-height:0; left:calc(100 * var(--design-px)); color:#5f5f5f; font-size:calc(19 * var(--design-px)); top:calc(910 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px)); width:calc(840 * var(--design-px)); --step:4">
+          <p style="line-height:1.5; margin-bottom:0">모바일 화면에 맞게 게시글 목록을 설계하고,</p>
+          <p style="line-height:1.5">제목 아래에 작성자/등록일/조회수를 함께 배치함 (AS-IS. 4)</p>
+        </div>
+        <p class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:1.3; left:calc(980 * var(--design-px)); color:#1b1b1b; font-size:calc(26 * var(--design-px)); top:calc(388 * var(--design-px)); letter-spacing:calc(-0.26 * var(--design-px)); white-space:nowrap; --step:2">후원승인 표</p>
+        <div class="reveal" style="position:absolute; background:#fff; border-width:max(1px,calc(2 * var(--design-px))); border-color:#e4e4e4; border-style:solid; height:calc(450 * var(--design-px)); left:calc(980 * var(--design-px)); overflow:clip; border-radius:calc(20 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(440 * var(--design-px)); width:calc(380 * var(--design-px)); --step:3">
+          <div style="position:absolute; height:calc(1088.861 * var(--design-px)); left:calc(14 * var(--design-px)); top:calc(-559 * var(--design-px)); width:calc(348 * var(--design-px))">
+            <img src="assets/sponsorship-original.png" alt="행사명이 여러 줄로 쪼개지는 기존 후원승인 표" style="position:absolute; inset:0; max-width:none; object-fit:cover; pointer-events:none; width:100%; height:100%">
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#1b1b1b; align-content:stretch; display:flex; align-items:flex-start; left:calc(994 * var(--design-px)); overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(6 * var(--design-px)); border-radius:calc(999 * var(--design-px)); top:calc(454 * var(--design-px)); --step:3">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(16 * var(--design-px)); color:#fff; white-space:nowrap">AS-IS</p>
+        </div>
+        <div class="reveal" style="position:absolute; left:calc(1372 * var(--design-px)); width:calc(56 * var(--design-px)); height:calc(56 * var(--design-px)); top:calc(637 * var(--design-px)); --step:4">
+          <img src="assets/mobile-comparison-arrow.svg" alt="" style="position:absolute; display:block; inset:0; max-width:none; width:100%; height:100%">
+        </div>
+        <p class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:900; line-height:1.5; left:calc(1385 * var(--design-px)); font-size:calc(30 * var(--design-px)); color:#fff; top:calc(639 * var(--design-px)); letter-spacing:calc(-0.3 * var(--design-px)); white-space:nowrap; --step:4">→</p>
+        <div class="reveal" style="position:absolute; background:#fff; border-width:max(1px,calc(3 * var(--design-px))); border-color:#fd5e10; border-style:solid; height:calc(450 * var(--design-px)); left:calc(1440 * var(--design-px)); overflow:clip; border-radius:calc(20 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(440 * var(--design-px)); width:calc(380 * var(--design-px)); --step:3">
+          <div style="position:absolute; height:calc(1088.861 * var(--design-px)); left:calc(13 * var(--design-px)); top:calc(-502 * var(--design-px)); width:calc(348 * var(--design-px)); border:var(--design-px) solid #b7babe">
+            <img src="assets/sponsorship-redesign.png" alt="행사별로 주요 정보를 묶은 후원승인 표 개선안" style="position:absolute; inset:0; max-width:none; object-fit:cover; pointer-events:none; width:100%; height:100%">
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fd5e10; align-content:stretch; display:flex; align-items:flex-start; left:calc(1454 * var(--design-px)); overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(6 * var(--design-px)); border-radius:calc(999 * var(--design-px)); top:calc(454 * var(--design-px)); --step:3">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(16 * var(--design-px)); color:#fff; white-space:nowrap">TO-BE</p>
+        </div>
+        <div class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:500; line-height:0; left:calc(980 * var(--design-px)); color:#5f5f5f; font-size:calc(19 * var(--design-px)); top:calc(910 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px)); width:calc(840 * var(--design-px)); --step:4">
+          <p style="line-height:1.5; margin-bottom:0">행사명/기관/기간을 행사별로 묶어</p>
+          <p style="line-height:1.5">과한 줄바꿈 없이 정보 사이의 관계를 유지함 (AS-IS. 6)</p>
+        </div>
+
+        <p class="design-number" data-page-number aria-hidden="true">14</p>
+      </section>
+
+      <section class="slide design-slide" aria-labelledby="title-12" hidden>
+        <p class="design-kicker reveal">03. 어떻게 바꾸는가 - 한눈에 읽히는 모바일 화면</p>
+        <h2 class="design-headline reveal" id="title-12" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:0; left:calc(100 * var(--design-px)); color:#1b1b1b; font-size:calc(54 * var(--design-px)); top:calc(169 * var(--design-px)); letter-spacing:calc(-1.35 * var(--design-px)); width:calc(1080 * var(--design-px)); --step:1">
+          <span class="design-heading-line" style="line-height:1.32; margin-bottom:0">첨부파일을 열기 전에</span>
+          <span class="design-heading-line"><span style="line-height:1.32; color:#fd5e10">공고의 핵심</span><span style="line-height:1.32">을 먼저 봅니다</span></span>
+        </h2>
+        <div class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:0; left:calc(1260 * var(--design-px)); color:#5f5f5f; font-size:calc(21 * var(--design-px)); top:calc(212 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:calc(560 * var(--design-px)); --step:1">
+          <p style="line-height:1.6; margin-bottom:0">사업공고 본문 상단에 핵심 정보 8가지를 요약 카드로 정리해,</p>
+          <p style="line-height:1.6; margin-bottom:0">이용자가 지원 가능 여부를 바로 판단할 수 있게 합니다.</p>
+          <p style="line-height:1.6">(벤치마킹 인사이트2)</p>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; border-width:max(1px,calc(2 * var(--design-px))); border-color:#e4e4e4; border-style:solid; height:calc(590 * var(--design-px)); left:calc(100 * var(--design-px)); overflow:clip; border-radius:calc(20 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(392 * var(--design-px)); width:calc(420 * var(--design-px)); --step:2">
+          <div style="position:absolute; height:calc(1295 * var(--design-px)); left:calc(-218 * var(--design-px)); top:calc(-65 * var(--design-px)); width:calc(729 * var(--design-px))">
+            <img src="assets/announcement-original.png" alt="기존 사업공고 상세 페이지" style="position:absolute; inset:0; max-width:none; object-fit:cover; pointer-events:none; width:100%; height:100%">
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#1b1b1b; align-content:stretch; display:flex; align-items:flex-start; left:calc(114 * var(--design-px)); overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(6 * var(--design-px)); border-radius:calc(999 * var(--design-px)); top:calc(406 * var(--design-px)); --step:3">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(16 * var(--design-px)); color:#fff; white-space:nowrap">AS-IS</p>
+        </div>
+        <div class="reveal" style="position:absolute; left:calc(534 * var(--design-px)); width:calc(56 * var(--design-px)); height:calc(56 * var(--design-px)); top:calc(659 * var(--design-px)); --step:4">
+          <img src="assets/announcement-comparison-arrow.svg" alt="" style="position:absolute; display:block; inset:0; max-width:none; width:100%; height:100%">
+        </div>
+        <p class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:900; line-height:1.5; left:calc(547 * var(--design-px)); font-size:calc(30 * var(--design-px)); color:#fff; top:calc(661 * var(--design-px)); letter-spacing:calc(-0.3 * var(--design-px)); white-space:nowrap; --step:4">→</p>
+        <div class="reveal" style="position:absolute; background:#fff; border-width:max(1px,calc(3 * var(--design-px))); border-color:#fd5e10; border-style:solid; height:calc(590 * var(--design-px)); left:calc(604 * var(--design-px)); overflow:clip; border-radius:calc(20 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(392 * var(--design-px)); width:calc(520 * var(--design-px)); --step:2">
+          <div style="position:absolute; height:calc(1093 * var(--design-px)); left:calc(-98 * var(--design-px)); top:calc(-68 * var(--design-px)); width:calc(615 * var(--design-px))">
+            <img src="assets/announcement-redesign.png" alt="본문 상단에 공고 핵심 정보 여덟 가지를 요약한 개선안" style="position:absolute; inset:0; max-width:none; object-fit:cover; pointer-events:none; width:100%; height:100%">
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fd5e10; align-content:stretch; display:flex; align-items:flex-start; left:calc(618 * var(--design-px)); overflow:clip; padding-inline:calc(14 * var(--design-px)); padding-block:calc(6 * var(--design-px)); border-radius:calc(999 * var(--design-px)); top:calc(406 * var(--design-px)); --step:3">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(16 * var(--design-px)); color:#fff; white-space:nowrap">TO-BE</p>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(20 * var(--design-px)); height:calc(590 * var(--design-px)); align-items:flex-start; left:calc(1164 * var(--design-px)); overflow:clip; padding-inline:calc(36 * var(--design-px)); padding-block:calc(32 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(392 * var(--design-px)); width:calc(656 * var(--design-px)); --step:2">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(24 * var(--design-px)); letter-spacing:calc(-0.24 * var(--design-px)); white-space:nowrap">공고 상단 요약 8개 항목</p>
+          <div style="overflow-wrap:break-word; align-content:stretch; display:flex; flex-direction:column; gap:calc(12 * var(--design-px)); align-items:flex-start; line-height:1.3; overflow:clip; position:relative; flex-shrink:0; width:100%; white-space:nowrap">
+            <div style="align-content:stretch; display:flex; gap:calc(12 * var(--design-px)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#f6f6f6; align-content:stretch; display:flex; flex:1 0 0; gap:calc(14 * var(--design-px)); align-items:center; min-width:var(--design-px); overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(18 * var(--design-px)); position:relative; border-radius:calc(14 * var(--design-px))">
+                <p style="font-weight:900; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(18 * var(--design-px)); letter-spacing:calc(-0.18 * var(--design-px))">01</p>
+                <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">공고번호</p>
+              </div>
+              <div style="background:#f6f6f6; align-content:stretch; display:flex; flex:1 0 0; gap:calc(14 * var(--design-px)); align-items:center; min-width:var(--design-px); overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(18 * var(--design-px)); position:relative; border-radius:calc(14 * var(--design-px))">
+                <p style="font-weight:900; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(18 * var(--design-px)); letter-spacing:calc(-0.18 * var(--design-px))">02</p>
+                <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">주최/주관</p>
+              </div>
+            </div>
+            <div style="align-content:stretch; display:flex; gap:calc(12 * var(--design-px)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#f6f6f6; align-content:stretch; display:flex; flex:1 0 0; gap:calc(14 * var(--design-px)); align-items:center; min-width:var(--design-px); overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(18 * var(--design-px)); position:relative; border-radius:calc(14 * var(--design-px))">
+                <p style="font-weight:900; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(18 * var(--design-px)); letter-spacing:calc(-0.18 * var(--design-px))">03</p>
+                <p style="font-weight:700; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">신청기간 (D-day)</p>
+              </div>
+              <div style="background:#f6f6f6; align-content:stretch; display:flex; flex:1 0 0; gap:calc(14 * var(--design-px)); align-items:center; min-width:var(--design-px); overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(18 * var(--design-px)); position:relative; border-radius:calc(14 * var(--design-px))">
+                <p style="font-weight:900; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(18 * var(--design-px)); letter-spacing:calc(-0.18 * var(--design-px))">04</p>
+                <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">지원대상</p>
+              </div>
+            </div>
+            <div style="align-content:stretch; display:flex; gap:calc(12 * var(--design-px)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#f6f6f6; align-content:stretch; display:flex; flex:1 0 0; gap:calc(14 * var(--design-px)); align-items:center; min-width:var(--design-px); overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(18 * var(--design-px)); position:relative; border-radius:calc(14 * var(--design-px))">
+                <p style="font-weight:900; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(18 * var(--design-px)); letter-spacing:calc(-0.18 * var(--design-px))">05</p>
+                <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">사업개요</p>
+              </div>
+              <div style="background:#f6f6f6; align-content:stretch; display:flex; flex:1 0 0; gap:calc(14 * var(--design-px)); align-items:center; min-width:var(--design-px); overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(18 * var(--design-px)); position:relative; border-radius:calc(14 * var(--design-px))">
+                <p style="font-weight:900; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(18 * var(--design-px)); letter-spacing:calc(-0.18 * var(--design-px))">06</p>
+                <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">지원내용</p>
+              </div>
+            </div>
+            <div style="align-content:stretch; display:flex; gap:calc(12 * var(--design-px)); align-items:flex-start; overflow:clip; position:relative; flex-shrink:0; width:100%">
+              <div style="background:#f6f6f6; align-content:stretch; display:flex; flex:1 0 0; gap:calc(14 * var(--design-px)); align-items:center; min-width:var(--design-px); overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(18 * var(--design-px)); position:relative; border-radius:calc(14 * var(--design-px))">
+                <p style="font-weight:900; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(18 * var(--design-px)); letter-spacing:calc(-0.18 * var(--design-px))">07</p>
+                <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">신청방법</p>
+              </div>
+              <div style="background:#f6f6f6; align-content:stretch; display:flex; flex:1 0 0; gap:calc(14 * var(--design-px)); align-items:center; min-width:var(--design-px); overflow:clip; padding-inline:calc(20 * var(--design-px)); padding-block:calc(18 * var(--design-px)); position:relative; border-radius:calc(14 * var(--design-px))">
+                <p style="font-weight:900; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(18 * var(--design-px)); letter-spacing:calc(-0.18 * var(--design-px))">08</p>
+                <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px))">문의처</p>
+              </div>
+            </div>
+          </div>
+          <div style="background:#fd5e10; align-content:stretch; display:flex; flex-direction:column; align-items:flex-start; overflow:clip; padding-inline:calc(24 * var(--design-px)); padding-block:calc(18 * var(--design-px)); position:relative; border-radius:calc(14 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.5; position:relative; flex-shrink:0; font-size:calc(18 * var(--design-px)); color:#fff; letter-spacing:calc(-0.18 * var(--design-px)); width:100%">마감이 가까운 공고는 D-day로 강조하고, 모바일에서도 같은 순서로 보여<br>줍니다.</p>
+          </div>
+        </div>
+
+        <p class="design-number" data-page-number aria-hidden="true">15</p>
+      </section>
+
+      <section class="slide design-slide" aria-labelledby="title-13" hidden>
+        <p class="design-kicker reveal">04. 사용성 검증 계획</p>
+        <h2 class="design-headline reveal" id="title-13" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:0; left:calc(100 * var(--design-px)); color:#1b1b1b; font-size:calc(54 * var(--design-px)); top:calc(169 * var(--design-px)); letter-spacing:calc(-1.35 * var(--design-px)); width:calc(1080 * var(--design-px)); --step:1">
+          <span class="design-heading-line" style="margin-bottom:0"><span style="line-height:1.32; color:#fd5e10">같은 과제로</span><span style="line-height:1.32"> 기존 화면과</span></span>
+          <span class="design-heading-line"><span style="line-height:1.32">개선 화면을 </span><span style="line-height:1.32; color:#fd5e10">비교</span><span style="line-height:1.32">하겠습니다</span></span>
+        </h2>
+        <p class="validation-intro reveal" style="--step:1">백귀리·김아현의 국문 홈페이지 사용성 검증 계획입니다.<br>현재 클릭 수·수행 시간·성공률은 측정하지 않았습니다.</p>
+        <div class="validation-plan reveal" style="--step:2" role="group" aria-labelledby="validation-plan-title">
+          <p class="validation-owner">백귀리 / 김아현 담당</p>
+          <h3 id="validation-plan-title">국문 홈페이지 사용성 검증</h3>
+          <dl>
+            <div><dt>대상</dt><dd>주요 사용자 유형별 2명씩, 총 10명</dd></div>
+            <div><dt>시점</dt><dd>구현 후·운영 전환 전, 착수 후 101~110일 목표</dd></div>
+            <div><dt>방법</dt><dd>기존·개선 화면의 같은 과제 + 시선 추적 + 인터뷰</dd></div>
+            <div><dt>목표</dt><dd>핵심 정보까지 클릭·탭 3회 이내 / 도움 없이 과제 성공률 90% 이상</dd></div>
+            <div><dt>조건</dt><dd>대상·인원·과제·목표치는 착수 후 KHIDI와 협의해 확정</dd></div>
+          </dl>
+          <p class="validation-status">향후 수행 계획이며, 현재 측정 결과가 아닙니다.</p>
+        </div>
+        <div class="validation-aside reveal" style="--step:2" role="group" aria-labelledby="validation-aside-title">
+          <h3 id="validation-aside-title">검증 조건과 담당 구분</h3>
+          <article class="validation-card" style="--card-y:48">
+            <h4><span aria-hidden="true">01</span>같은 조건으로 비교</h4>
+            <p>같은 시작 화면·같은 과제에서 클릭과 탭 수 기록</p>
+            <p class="validation-card-detail">정확한 도착 페이지와 확인한 정보를 기준으로 성공 여부 판정</p>
+          </article>
+          <article class="validation-card" style="--card-y:228.5">
+            <h4><span aria-hidden="true">02</span>두 사람의 진행 역할 구분</h4>
+            <p>1명: 과제 안내·인터뷰 / 1명: 수행 결과 기록</p>
+            <p class="validation-card-detail">시간·성공 여부·클릭·오류 행동·장비 상태 기록</p>
+          </article>
+          <article class="validation-card" style="--card-y:409">
+            <h4><span aria-hidden="true">03</span>화면 평가 전에 메뉴 구조 검증</h4>
+            <p>설계 초반 트리테스트로 메뉴 이름과 분류를 확인<br>착수 후 31~36일 목표, 유형별 4명씩 총 20명 계획<br>결과를 메뉴 수정에 반영한 뒤 구현 화면의 사용성을 평가</p>
+          </article>
+          <p class="validation-note">※ 기능·연계·성능·보안·접근성 시험은 QA 및 해당 분야의 가상 사내 담당자가<br>수행하는 계획이며, 국문 사용성 평가와 구분합니다.</p>
+        </div>
+        <p class="design-number" data-page-number aria-hidden="true">16</p>
+      </section>
+
+      <section class="slide design-slide" aria-labelledby="title-14" hidden>
+        <p class="design-kicker reveal">05. 조직/일정/예산 - 역할 분담과 150일 계획</p>
+        <h2 class="design-headline reveal" id="title-14" style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:0; left:calc(100 * var(--design-px)); color:#fd5e10; font-size:calc(54 * var(--design-px)); top:calc(169 * var(--design-px)); letter-spacing:calc(-1.35 * var(--design-px)); width:calc(1080 * var(--design-px)); --step:1"><span style="line-height:1.32; color:#1b1b1b">두 사람의 </span><span style="line-height:1.32">담당 과업</span><span style="line-height:1.32; color:#1b1b1b">과</span><span style="line-height:1.32"> 전체 사업의 수행 계획</span></h2>
+        <p class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.6; left:calc(1260 * var(--design-px)); color:#5f5f5f; font-size:calc(21 * var(--design-px)); top:calc(212 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:calc(560 * var(--design-px)); --step:1">전체 사업은 150일·9,900만 원 기준입니다. 인력 규모 등은<br>모의 계획값이며 과업별 작업량은 아직 검증하지 않았습니다.</p>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(12 * var(--design-px)); height:calc(588 * var(--design-px)); align-items:flex-start; left:calc(100 * var(--design-px)); overflow:clip; padding-inline:calc(32 * var(--design-px)); padding-block:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(392 * var(--design-px)); width:calc(520 * var(--design-px)); --step:2">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(24 * var(--design-px)); letter-spacing:calc(-0.24 * var(--design-px)); white-space:nowrap">수행 조직</p>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:center; overflow:clip; padding-inline:calc(18 * var(--design-px)); padding-block:calc(12 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; font-size:calc(19 * var(--design-px)); color:#000; letter-spacing:calc(-0.19 * var(--design-px)); white-space:nowrap">사업관리 (총괄 PM)</p>
+            <span class="team-count">1명</span>
+          </div>
+          <div style="overflow-wrap:break-word; background:#ffefe5; align-content:stretch; display:flex; gap:calc(10 * var(--design-px)); align-items:center; line-height:1.3; overflow:clip; padding-inline:calc(18 * var(--design-px)); padding-block:calc(11 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; color:#fd5e10; width:100%; white-space:nowrap">
+            <p style="font-weight:700; position:relative; flex-shrink:0; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px))">국문 홈페이지 기획</p>
+            <p style="font-weight:500; position:relative; flex-shrink:0; font-size:calc(17 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px))">백귀리 / 김아현</p>
+            <span class="team-count">2명</span>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:center; overflow:clip; padding-inline:calc(18 * var(--design-px)); padding-block:calc(11 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px)); white-space:nowrap">영문 홈페이지 기획/디자인</p>
+            <span class="team-count">2명</span>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:center; overflow:clip; padding-inline:calc(18 * var(--design-px)); padding-block:calc(11 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px)); white-space:nowrap">개발</p>
+            <span class="team-count">2명</span>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:center; overflow:clip; padding-inline:calc(18 * var(--design-px)); padding-block:calc(11 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px)); white-space:nowrap">시험/기술 검증</p>
+            <span class="team-count">4명</span>
+          </div>
+          <div style="background:#f6f6f6; align-content:stretch; display:flex; align-items:center; overflow:clip; padding-inline:calc(18 * var(--design-px)); padding-block:calc(11 * var(--design-px)); position:relative; border-radius:calc(12 * var(--design-px)); flex-shrink:0; width:100%">
+            <p style="overflow-wrap:break-word; font-weight:500; line-height:1.3; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(19 * var(--design-px)); letter-spacing:calc(-0.19 * var(--design-px)); white-space:nowrap">영문 콘텐츠 (번역/검수)</p>
+            <span class="team-count">2명</span>
+          </div>
+          <div style="overflow-wrap:break-word; font-weight:400; line-height:0; min-width:100%; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(16 * var(--design-px)); letter-spacing:calc(-0.16 * var(--design-px)); width:min-content">
+            <p style="line-height:1.55; margin-bottom:0">KHIDI 승인/검수 / 기존 유지관리 업체 협조</p>
+            <p style="line-height:1.55">13명 / 244인일 (계획값, 가정)</p>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; height:calc(588 * var(--design-px)); left:calc(644 * var(--design-px)); overflow:clip; border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(392 * var(--design-px)); width:calc(700 * var(--design-px)); --step:2">
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:700; line-height:1.3; left:calc(28 * var(--design-px)); color:#1b1b1b; font-size:calc(24 * var(--design-px)); top:calc(28 * var(--design-px)); letter-spacing:calc(-0.24 * var(--design-px)); white-space:nowrap">추진 일정 (150일)</p>
+          <div style="position:absolute; background:#e4e4e4; height:calc(410 * var(--design-px)); left:calc(210 * var(--design-px)); top:calc(84 * var(--design-px)); width:var(--design-px)"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.3; left:calc(194 * var(--design-px)); color:#9a9a9a; font-size:calc(13 * var(--design-px)); top:calc(70 * var(--design-px)); white-space:nowrap">1일</p>
+          <div style="position:absolute; background:#e4e4e4; height:calc(410 * var(--design-px)); left:calc(298.93 * var(--design-px)); top:calc(84 * var(--design-px)); width:var(--design-px)"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.3; left:calc(282.93 * var(--design-px)); color:#9a9a9a; font-size:calc(13 * var(--design-px)); top:calc(70 * var(--design-px)); white-space:nowrap">30일</p>
+          <div style="position:absolute; background:#e4e4e4; height:calc(410 * var(--design-px)); left:calc(390.93 * var(--design-px)); top:calc(84 * var(--design-px)); width:var(--design-px)"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.3; left:calc(374.93 * var(--design-px)); color:#9a9a9a; font-size:calc(13 * var(--design-px)); top:calc(70 * var(--design-px)); white-space:nowrap">60일</p>
+          <div style="position:absolute; background:#e4e4e4; height:calc(410 * var(--design-px)); left:calc(482.93 * var(--design-px)); top:calc(84 * var(--design-px)); width:var(--design-px)"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.3; left:calc(466.93 * var(--design-px)); color:#9a9a9a; font-size:calc(13 * var(--design-px)); top:calc(70 * var(--design-px)); white-space:nowrap">90일</p>
+          <div style="position:absolute; background:#e4e4e4; height:calc(410 * var(--design-px)); left:calc(574.93 * var(--design-px)); top:calc(84 * var(--design-px)); width:var(--design-px)"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.3; left:calc(558.93 * var(--design-px)); color:#9a9a9a; font-size:calc(13 * var(--design-px)); top:calc(70 * var(--design-px)); white-space:nowrap">120일</p>
+          <div style="position:absolute; background:#e4e4e4; height:calc(410 * var(--design-px)); left:calc(666.93 * var(--design-px)); top:calc(84 * var(--design-px)); width:var(--design-px)"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.3; left:calc(650.93 * var(--design-px)); color:#9a9a9a; font-size:calc(13 * var(--design-px)); top:calc(70 * var(--design-px)); white-space:nowrap">150일</p>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:500; line-height:1.5; left:calc(28 * var(--design-px)); color:#1b1b1b; font-size:calc(17 * var(--design-px)); top:calc(104 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); white-space:nowrap">착수</p>
+          <div style="position:absolute; background:#ffb48a; height:calc(22 * var(--design-px)); left:calc(210 * var(--design-px)); border-radius:calc(11 * var(--design-px)); top:calc(107 * var(--design-px)); width:calc(30 * var(--design-px))"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:500; line-height:1.5; left:calc(28 * var(--design-px)); color:#1b1b1b; font-size:calc(17 * var(--design-px)); top:calc(160 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); white-space:nowrap">분석/환경 준비</p>
+          <div style="position:absolute; background:#ffb48a; height:calc(22 * var(--design-px)); left:calc(210 * var(--design-px)); border-radius:calc(11 * var(--design-px)); top:calc(163 * var(--design-px)); width:calc(91 * var(--design-px))"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:500; line-height:1.5; left:calc(28 * var(--design-px)); color:#1b1b1b; font-size:calc(17 * var(--design-px)); top:calc(216 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); white-space:nowrap">메뉴 검증/설계</p>
+          <div style="position:absolute; background:#ffb48a; height:calc(22 * var(--design-px)); left:calc(256 * var(--design-px)); border-radius:calc(11 * var(--design-px)); top:calc(219 * var(--design-px)); width:calc(64 * var(--design-px))"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:500; line-height:1.5; left:calc(28 * var(--design-px)); color:#1b1b1b; font-size:calc(17 * var(--design-px)); top:calc(272 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); white-space:nowrap">구현/번역</p>
+          <div style="position:absolute; background:#ffb48a; height:calc(22 * var(--design-px)); left:calc(256 * var(--design-px)); border-radius:calc(11 * var(--design-px)); top:calc(275 * var(--design-px)); width:calc(259 * var(--design-px))"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:500; line-height:1.5; left:calc(28 * var(--design-px)); color:#1b1b1b; font-size:calc(17 * var(--design-px)); top:calc(328 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); white-space:nowrap">시험/사용성 평가</p>
+          <div style="position:absolute; background:#ffb48a; height:calc(22 * var(--design-px)); left:calc(484 * var(--design-px)); border-radius:calc(11 * var(--design-px)); top:calc(331 * var(--design-px)); width:calc(88 * var(--design-px))"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:500; line-height:1.5; left:calc(28 * var(--design-px)); color:#1b1b1b; font-size:calc(17 * var(--design-px)); top:calc(384 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); white-space:nowrap">운영 전환/교육</p>
+          <div style="position:absolute; background:#ffb48a; height:calc(22 * var(--design-px)); left:calc(573 * var(--design-px)); border-radius:calc(11 * var(--design-px)); top:calc(387 * var(--design-px)); width:calc(64 * var(--design-px))"></div>
+          <p style="overflow-wrap:break-word; position:absolute; font-weight:500; line-height:1.5; left:calc(28 * var(--design-px)); color:#1b1b1b; font-size:calc(17 * var(--design-px)); top:calc(440 * var(--design-px)); letter-spacing:calc(-0.17 * var(--design-px)); white-space:nowrap">보완/인계/검수</p>
+          <div style="position:absolute; background:#ffb48a; height:calc(22 * var(--design-px)); left:calc(637 * var(--design-px)); border-radius:calc(11 * var(--design-px)); top:calc(443 * var(--design-px)); width:calc(30 * var(--design-px))"></div>
+          <div style="position:absolute; display:flex; height:calc(12 * var(--design-px)); align-items:center; justify-content:center; left:calc(232 * var(--design-px)); top:calc(512 * var(--design-px)); width:calc(14 * var(--design-px))">
+            <div style="flex:0 0 auto; rotate:180deg">
+              <div style="height:calc(12 * var(--design-px)); position:relative; width:calc(14 * var(--design-px))">
+                <div style="position:absolute; bottom:25%; left:6.7%; right:6.7%; top:0">
+                  <img src="assets/schedule-milestone.svg" alt="" style="display:block; max-width:none; width:100%; height:100%">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="translate:-50% 0; overflow-wrap:break-word; position:absolute; font-weight:500; line-height:0; left:calc(253 * var(--design-px)); color:#5f5f5f; font-size:calc(13 * var(--design-px)); text-align:center; top:calc(528 * var(--design-px)); width:calc(60 * var(--design-px))">
+            <p style="line-height:1.35; margin-bottom:0">착수보고</p>
+            <p style="line-height:1.35">10일</p>
+          </div>
+          <div style="position:absolute; display:flex; height:calc(12 * var(--design-px)); align-items:center; justify-content:center; left:calc(506 * var(--design-px)); top:calc(512 * var(--design-px)); width:calc(14 * var(--design-px))">
+            <div style="flex:0 0 auto; rotate:180deg">
+              <div style="height:calc(12 * var(--design-px)); position:relative; width:calc(14 * var(--design-px))">
+                <div style="position:absolute; bottom:25%; left:6.7%; right:6.7%; top:0">
+                  <img src="assets/schedule-milestone.svg" alt="" style="display:block; max-width:none; width:100%; height:100%">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="translate:-100% 0; overflow-wrap:break-word; position:absolute; font-weight:500; line-height:0; left:calc(533 * var(--design-px)); color:#5f5f5f; font-size:calc(13 * var(--design-px)); text-align:right; top:calc(528 * var(--design-px)); width:calc(60 * var(--design-px))">
+            <p style="line-height:1.35; margin-bottom:0">구현 완료</p>
+            <p style="line-height:1.35">100일</p>
+          </div>
+          <div style="position:absolute; display:flex; height:calc(12 * var(--design-px)); align-items:center; justify-content:center; left:calc(567 * var(--design-px)); top:calc(512 * var(--design-px)); width:calc(14 * var(--design-px))">
+            <div style="flex:0 0 auto; rotate:180deg">
+              <div style="height:calc(12 * var(--design-px)); position:relative; width:calc(14 * var(--design-px))">
+                <div style="position:absolute; bottom:25%; left:6.7%; right:6.7%; top:0">
+                  <img src="assets/schedule-milestone.svg" alt="" style="display:block; max-width:none; width:100%; height:100%">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="translate:-50% 0; overflow-wrap:break-word; position:absolute; font-weight:500; line-height:0; left:calc(588 * var(--design-px)); color:#5f5f5f; font-size:calc(13 * var(--design-px)); text-align:center; top:calc(528 * var(--design-px)); width:calc(60 * var(--design-px))">
+            <p style="line-height:1.35; margin-bottom:0">오픈</p>
+            <p style="line-height:1.35">120일</p>
+          </div>
+          <div style="position:absolute; display:flex; height:calc(12 * var(--design-px)); align-items:center; justify-content:center; left:calc(659 * var(--design-px)); top:calc(512 * var(--design-px)); width:calc(14 * var(--design-px))">
+            <div style="flex:0 0 auto; rotate:180deg">
+              <div style="height:calc(12 * var(--design-px)); position:relative; width:calc(14 * var(--design-px))">
+                <div style="position:absolute; bottom:25%; left:6.7%; right:6.7%; top:0">
+                  <img src="assets/schedule-milestone.svg" alt="" style="display:block; max-width:none; width:100%; height:100%">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="translate:-100% 0; overflow-wrap:break-word; position:absolute; font-weight:500; line-height:0; left:calc(688 * var(--design-px)); color:#5f5f5f; font-size:calc(13 * var(--design-px)); text-align:right; top:calc(528 * var(--design-px)); width:calc(60 * var(--design-px))">
+            <p style="line-height:1.35; margin-bottom:0">인계/검수</p>
+            <p style="line-height:1.35">150일</p>
+          </div>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(16 * var(--design-px)); height:calc(588 * var(--design-px)); align-items:center; left:calc(1368 * var(--design-px)); overflow:clip; padding-inline:calc(32 * var(--design-px)); padding-block:calc(28 * var(--design-px)); border-radius:calc(24 * var(--design-px)); box-shadow:0 calc(8 * var(--design-px)) calc(32 * var(--design-px)) 0 rgba(0,0,0,0.06); top:calc(392 * var(--design-px)); width:calc(452 * var(--design-px)); --step:2">
+          <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(24 * var(--design-px)); letter-spacing:calc(-0.24 * var(--design-px)); width:min-content">사업 예산</p>
+          <div style="overflow:clip; position:relative; flex-shrink:0; width:calc(220 * var(--design-px)); height:calc(220 * var(--design-px))">
+            <div style="position:absolute; left:0; width:calc(220 * var(--design-px)); height:calc(220 * var(--design-px)); top:0">
+              <img src="assets/budget-labor-arc.svg" alt="" style="position:absolute; display:block; inset:0; max-width:none; width:100%; height:100%">
+            </div>
+            <div style="position:absolute; left:0; width:calc(220 * var(--design-px)); height:calc(220 * var(--design-px)); top:0">
+              <div style="position:absolute; inset:7.95% 66.77% 71.5% 13.98%">
+                <img src="assets/budget-expense-arc.svg" alt="" style="display:block; max-width:none; width:100%; height:100%">
+              </div>
+            </div>
+            <div style="position:absolute; left:0; width:calc(220 * var(--design-px)); height:calc(220 * var(--design-px)); top:0">
+              <div style="position:absolute; bottom:76.07%; left:22.94%; right:50%; top:0">
+                <img src="assets/budget-tax-arc.svg" alt="" style="display:block; max-width:none; width:100%; height:100%">
+              </div>
+            </div>
+            <div style="translate:-50% 0; overflow-wrap:break-word; position:absolute; font-weight:900; line-height:0; left:calc(110 * var(--design-px)); color:#1b1b1b; font-size:calc(30 * var(--design-px)); text-align:center; top:calc(74 * var(--design-px)); letter-spacing:calc(-0.3 * var(--design-px)); width:calc(220 * var(--design-px))">
+              <p style="line-height:1.2; margin-bottom:0">9,900</p>
+              <p style="line-height:1.2">만 원</p>
+            </div>
+          </div>
+          <div style="align-content:stretch; display:flex; gap:calc(10 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100%">
+            <div style="position:relative; flex-shrink:0; width:calc(12 * var(--design-px)); height:calc(12 * var(--design-px))">
+              <img src="assets/budget-labor-marker.svg" alt="" style="position:absolute; display:block; inset:0; max-width:none; width:100%; height:100%">
+            </div>
+            <div style="overflow-wrap:break-word; align-content:stretch; display:flex; flex:1 0 0; flex-direction:column; align-items:flex-start; line-height:1.4; min-width:var(--design-px); overflow:clip; position:relative">
+              <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(16 * var(--design-px)); letter-spacing:calc(-0.16 * var(--design-px)); width:100%">인건비</p>
+              <p style="font-weight:400; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(15 * var(--design-px)); letter-spacing:calc(-0.15 * var(--design-px)); width:100%">86,369,360원</p>
+            </div>
+            <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px)); white-space:nowrap">87.2%</p>
+          </div>
+          <div style="align-content:stretch; display:flex; gap:calc(10 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100%">
+            <div style="position:relative; flex-shrink:0; width:calc(12 * var(--design-px)); height:calc(12 * var(--design-px))">
+              <img src="assets/budget-expense-marker.svg" alt="" style="position:absolute; display:block; inset:0; max-width:none; width:100%; height:100%">
+            </div>
+            <div style="overflow-wrap:break-word; align-content:stretch; display:flex; flex:1 0 0; flex-direction:column; align-items:flex-start; line-height:1.4; min-width:var(--design-px); overflow:clip; position:relative">
+              <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(16 * var(--design-px)); letter-spacing:calc(-0.16 * var(--design-px)); width:100%">도구/관리비/보완 대비/이익</p>
+              <p style="font-weight:400; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(15 * var(--design-px)); letter-spacing:calc(-0.15 * var(--design-px)); width:100%">3,630,640원</p>
+            </div>
+            <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px)); white-space:nowrap">3.7%</p>
+          </div>
+          <div style="align-content:stretch; display:flex; gap:calc(10 * var(--design-px)); align-items:center; overflow:clip; position:relative; flex-shrink:0; width:100%">
+            <div style="position:relative; flex-shrink:0; width:calc(12 * var(--design-px)); height:calc(12 * var(--design-px))">
+              <img src="assets/budget-tax-marker.svg" alt="" style="position:absolute; display:block; inset:0; max-width:none; width:100%; height:100%">
+            </div>
+            <div style="overflow-wrap:break-word; align-content:stretch; display:flex; flex:1 0 0; flex-direction:column; align-items:flex-start; line-height:1.4; min-width:var(--design-px); overflow:clip; position:relative">
+              <p style="font-weight:500; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(16 * var(--design-px)); letter-spacing:calc(-0.16 * var(--design-px)); width:100%">부가세</p>
+              <p style="font-weight:400; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(15 * var(--design-px)); letter-spacing:calc(-0.15 * var(--design-px)); width:100%">9,000,000원</p>
+            </div>
+            <p style="overflow-wrap:break-word; font-weight:700; line-height:1.3; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(20 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px)); white-space:nowrap">9.1%</p>
+          </div>
+        </div>
+
+        <p class="design-number" data-page-number aria-hidden="true">17</p>
+        <p class="reveal" style="overflow-wrap:break-word; position:absolute; font-weight:400; line-height:1.6; left:calc(100 * var(--design-px)); color:#5f5f5f; font-size:calc(21 * var(--design-px)); top:calc(280 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:calc(675 * var(--design-px)); --step:2">본 제안은 학습 목적의 모의 제안이며, 아귀가 기획·디자인·개발·시험·보안 등<br>분야별 전문인력을 자체 보유한 수행사라고 가정합니다.</p>
+      </section>
+
+      <section class="slide design-slide design-slide-orange" aria-labelledby="title-15" hidden>
+        <p class="design-kicker reveal">06. 핵심 제안과 기대효과</p>
+        <div class="reveal" style="position:absolute; font-weight:500; line-height:0; left:calc(100 * var(--design-px)); font-size:calc(28 * var(--design-px)); color:#fff; top:calc(367 * var(--design-px)); letter-spacing:calc(-0.28 * var(--design-px)); width:calc(1500 * var(--design-px)); --step:2">
+          <p style="line-height:1.6; margin-bottom:0">이용 목적별 퀵 메뉴, 기기 간 같은 접근 경로, 읽기 쉬운 모바일 화면으로</p>
+          <p style="line-height:1.6">필요한 서비스를 찾고 정보를 확인하는 부담을 줄이고자 합니다.</p>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(10 * var(--design-px)); height:calc(270 * var(--design-px)); align-items:flex-start; left:calc(100 * var(--design-px)); overflow:clip; padding-inline:calc(32 * var(--design-px)); padding-block:calc(30 * var(--design-px)); border-radius:calc(24 * var(--design-px)); top:calc(536 * var(--design-px)); width:calc(410 * var(--design-px)); --step:3">
+          <p style="font-weight:900; line-height:1.2; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(22 * var(--design-px)); letter-spacing:calc(-0.22 * var(--design-px)); white-space:nowrap">이용자</p>
+          <p style="font-weight:700; line-height:1.3; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(30 * var(--design-px)); letter-spacing:calc(-0.3 * var(--design-px)); width:min-content">찾는 정보에 쉽게 접근</p>
+          <p style="font-weight:400; line-height:1.5; min-width:100%; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(21 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:min-content">이용 목적별 퀵 메뉴를 통해 원하는 정보<br>로의 탐색 단계와 시간이 감소합니다.</p>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(10 * var(--design-px)); height:calc(270 * var(--design-px)); align-items:flex-start; left:calc(534 * var(--design-px)); overflow:clip; padding-inline:calc(32 * var(--design-px)); padding-block:calc(30 * var(--design-px)); border-radius:calc(24 * var(--design-px)); top:calc(536 * var(--design-px)); width:calc(410 * var(--design-px)); --step:3">
+          <p style="font-weight:900; line-height:1.2; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(22 * var(--design-px)); letter-spacing:calc(-0.22 * var(--design-px)); white-space:nowrap">이용자</p>
+          <p style="font-weight:700; line-height:1.3; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(30 * var(--design-px)); letter-spacing:calc(-0.3 * var(--design-px)); width:min-content">모바일에서도 한눈에 확인</p>
+          <p style="font-weight:400; line-height:1.5; min-width:100%; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(21 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:min-content">게시글 목록, 표와 공고 요약으로 가로스<br>크롤이나 문서 전체보기 없이 주요 정보<br>를 먼저 확인합니다.</p>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(10 * var(--design-px)); height:calc(270 * var(--design-px)); align-items:flex-start; left:calc(968 * var(--design-px)); overflow:clip; padding-inline:calc(32 * var(--design-px)); padding-block:calc(30 * var(--design-px)); border-radius:calc(24 * var(--design-px)); top:calc(536 * var(--design-px)); width:calc(410 * var(--design-px)); --step:3">
+          <p style="font-weight:900; line-height:1.2; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(22 * var(--design-px)); letter-spacing:calc(-0.22 * var(--design-px)); white-space:nowrap">KHIDI</p>
+          <p style="font-weight:700; line-height:1.3; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(30 * var(--design-px)); letter-spacing:calc(-0.3 * var(--design-px)); width:min-content">기기 간 일관된 서비스</p>
+          <p style="font-weight:400; line-height:1.5; min-width:100%; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(21 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:min-content">PC·모바일의 바로가기 항목과 접근 경로<br>를 통일합니다.</p>
+        </div>
+        <div class="reveal" style="position:absolute; background:#fff; align-content:stretch; display:flex; flex-direction:column; gap:calc(10 * var(--design-px)); height:calc(270 * var(--design-px)); align-items:flex-start; left:calc(1402 * var(--design-px)); overflow:clip; padding-inline:calc(32 * var(--design-px)); padding-block:calc(30 * var(--design-px)); border-radius:calc(24 * var(--design-px)); top:calc(536 * var(--design-px)); width:calc(410 * var(--design-px)); --step:3">
+          <p style="font-weight:900; line-height:1.2; position:relative; flex-shrink:0; color:#fd5e10; font-size:calc(22 * var(--design-px)); letter-spacing:calc(-0.22 * var(--design-px)); white-space:nowrap">KHIDI</p>
+          <p style="font-weight:700; line-height:1.3; min-width:100%; position:relative; flex-shrink:0; color:#1b1b1b; font-size:calc(30 * var(--design-px)); letter-spacing:calc(-0.3 * var(--design-px)); width:min-content">홈페이지 만족도 향상</p>
+          <p style="font-weight:400; line-height:1.5; min-width:100%; position:relative; flex-shrink:0; color:#5f5f5f; font-size:calc(21 * var(--design-px)); letter-spacing:calc(-0.21 * var(--design-px)); width:min-content">정보 탐색과 이용 편의를 높이는 개편을<br>지향합니다.</p>
+        </div>
+        <p class="reveal" style="position:absolute; font-weight:500; line-height:1.5; left:calc(100 * var(--design-px)); color:#d8d8d8; font-size:calc(20 * var(--design-px)); top:calc(836 * var(--design-px)); letter-spacing:calc(-0.2 * var(--design-px)); width:calc(1720 * var(--design-px)); --step:4">* 개편에 따른 기대효과이며, 현재 달성한 성과를 뜻하지 않습니다.</p>
+
+        <p class="design-number" data-page-number aria-hidden="true">18</p>
+        <h2 class="design-headline reveal" id="title-15" style="position:absolute; font-weight:700; line-height:1.4; left:calc(100 * var(--design-px)); font-size:calc(50 * var(--design-px)); color:#fff; top:calc(167 * var(--design-px)); letter-spacing:calc(-1.25 * var(--design-px)); white-space:nowrap; --step:1">처음 방문해도, 기기가 달라져도<br>필요한 정보를 쉽게 찾는 KHIDI 홈페이지</h2>
+      </section>
+
+      <section class="slide cover closing" aria-labelledby="title-16" hidden>
+        <p class="cover-chip reveal">직무수행능력평가2</p>
+        <h2 id="title-16" class="cover-title reveal" style="--step:1">E.O.D</h2>
+        <p class="cover-credits reveal" style="--step:2">TEAM. 아귀<br>STUD. 김아현, 백귀리<br>PROF. 김기태 교수님</p>
+      </section>
+    </div>
+
+    <nav class="controls" aria-label="장표 이동" hidden>
+      <button type="button" id="previous" aria-label="이전 장표" aria-keyshortcuts="ArrowLeft ArrowUp PageUp">←</button>
+      <span id="count" aria-hidden="true"></span>
+      <button type="button" id="next" aria-label="다음 장표" aria-keyshortcuts="ArrowRight ArrowDown PageDown Space">→</button>
+      <span class="sr-only" id="announcement" role="status"></span>
+    </nav>
+  </main>
+</body>
+</html>
